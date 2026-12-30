@@ -2,21 +2,23 @@
 
 Readers choose a paragraph, write a note or reply to an approved thread. Another person reviews every contribution. The article shows approved notes beside the text when Issue Side Menu is available, or above the full text when installed alone.
 
-[Download Passage Discussion 1.0](https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/main/downloads/passageDiscussion-1.0.0.0.tar.gz) · [See an approved note](https://github.com/jadlerfisher/ojs-reader-tools/blob/main/docs/discussion.png)
+[Download Passage Discussion 1.0.1.0](https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/gallery-candidates/downloads/passageDiscussion-1.0.1.0.tar.gz) · [See an approved note](https://github.com/jadlerfisher/ojs-reader-tools/blob/main/docs/discussion.png)
 
 ## Before you start
 
 - Tested on OJS 3.5.0-7, PHP 8.3 with DOM, libxml and mbstring, MariaDB 10.11, the default theme and [Inline HTML Galley](https://github.com/ulsdevteam/inlineHtmlGalley) 1.4.0.2. Enable the bundled HTML Article Galley plugin and Inline HTML Galley. Check that a published article displays its HTML directly on the article page. PDF-only articles have no discussion panel.
 - Use an open-access staging journal and a matched backup of the database, files, configuration and OJS encryption key. Use HTTPS for live logins. Exclude signed-in, session-specific and dashboard responses from shared caching. Check the client address reaching PHP if you use a reverse proxy.
 - Arrange private terminal access for the administrator and editor, an authenticator app and a verified OJS account in an active journal manager or journal editor group with the manager role. Enable email validation and confirm that your readers can complete it.
-- Review the supplied [discussion guidelines](templates/guidelines.tpl) with your editors. The interface is in English. Adapt the wording to your policy and review the actual retention behavior below.
+- Review the supplied [discussion guidelines](locale/en/locale.po) with your editors. The interface is in English. Adapt the wording to your policy and review the actual retention behavior below.
 
 ## Install and open discussion
+
+If you already installed this version from a Gallery, skip the upload and manual extraction. Continue with step 2. OJS creates the tables during installation and initializes the journal on first enable. Running `init` first also prepares the journal while the plugin is disabled. Repeating it preserves existing records.
 
 1. As a site administrator, upload the compressed archive in **Settings → Website → Plugins → Installed Plugins → Upload a New Plugin**. Leave it disabled for setup. If uploads are disabled, use these two commands for a fresh install from the OJS root instead.
 
    ```sh
-   tar -xzf /path/to/passageDiscussion-1.0.0.0.tar.gz -C plugins/generic
+   tar -xzf /path/to/passageDiscussion-1.0.1.0.tar.gz -C plugins/generic
    php lib/pkp/tools/installPluginVersion.php plugins/generic/passageDiscussion/version.xml
    ```
 
@@ -58,4 +60,6 @@ Enroll the assigned user with `enroll`. Access depends on the active group and e
 - If the panel is missing, verify initialization, publication and issue status, the first HTML galley and the presence of paragraphs. A custom theme needs `.page_article .inline_html_galley` and `{call_hook name="Templates::Article::Footer::PageFooter"}`. Clear compiled templates after changes.
 - Pause posting from the dashboard to keep approved notes visible. To remove the interface, disable the plugin. Disabling retains data. Back up the tables before upgrades and follow your journal’s retention policy before any permanent removal.
 
-Released under [GPLv3](LICENSE). The bundled authenticator library is [MIT licensed](lib/totp/LICENSE).
+Released under [GPLv3](LICENSE). The bundled subset of [RobThree/TwoFactorAuth 3.0.3](https://github.com/RobThree/TwoFactorAuth/tree/v3.0.3) is [MIT licensed](lib/totp/LICENSE). The included classes use a plugin-specific namespace so either plugin can run independently. No code is downloaded at runtime.
+
+The plugin sends no notes or user information to external services. Review third-party content embedded in your article HTML separately.

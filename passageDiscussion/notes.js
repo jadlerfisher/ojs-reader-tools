@@ -30,7 +30,7 @@
     };
     const resetPick = () => {
       body.querySelectorAll('.jn-choose').forEach(button => button.remove());
-      if (pick) pick.textContent='Choose in the article';
+      if (pick) pick.textContent=panel.dataset.choose;
     };
     panel.addEventListener('toggle', () => {
       if (panel.open) { if (index) index.open=false; }
@@ -74,8 +74,8 @@
       link.addEventListener('click',event=>{event.preventDefault(); jump(n);});
       if(!para.querySelector('.jn-marker')){
         const marker=document.createElement('button');
-        marker.className='jn-marker';marker.type='button';marker.textContent='Notes';
-        marker.setAttribute('aria-label','Read notes on paragraph '+n);
+        marker.className='jn-marker';marker.type='button';marker.textContent=panel.dataset.notes;
+        marker.setAttribute('aria-label',panel.dataset.readNotes.replace('__N__',String(n)));
         marker.addEventListener('click',()=>{
           open();jump(n,false);
           link.focus({preventScroll:true});
@@ -95,7 +95,7 @@
       select.disabled=reply!=='0';
       cancel.hidden=reply==='0';
       pick.hidden=!cancel.hidden;
-      form.querySelector('label[for="jn-message"]').textContent=cancel.hidden?'Your note':'Your reply';
+      form.querySelector('label[for="jn-message"]').textContent=cancel.hidden?panel.dataset.note:panel.dataset.reply;
       resetPick();
       jump(n,false);
       form.elements.noteText.focus();
@@ -104,12 +104,12 @@
     pick.hidden=false;
     pick.addEventListener('click',()=>{
       if(body.querySelector('.jn-choose')){resetPick();return;}
-      pick.textContent='Cancel passage selection';
+      pick.textContent=panel.dataset.cancel;
       for(const option of select.options){
         const n=Number(option.dataset.n);
         if(!paragraphs[n-1]) continue;
         const button=document.createElement('button');
-        button.type='button';button.className='jn-choose';button.textContent='Choose ¶ '+n;
+        button.type='button';button.className='jn-choose';button.textContent=panel.dataset.pick.replace('__N__',String(n));
         button.addEventListener('click',()=>write(n));
         paragraphs[n-1].append(button);
       }

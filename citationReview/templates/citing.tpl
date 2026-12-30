@@ -1,7 +1,7 @@
 <details id="cr-cited-by">
-  <summary>Cited by <span>{$crCitingWorks|count}</span></summary>
+  <summary>{translate key="plugins.generic.citationReview.citedBy"} <span>{$crCitingWorks|count}</span></summary>
   {if $crCitingWorks}
-    <p>Latest approval <time datetime="{$crChecked|escape}">{$crChecked|escape}</time></p>
+    <p>{translate key="plugins.generic.citationReview.latestApproval"} <time datetime="{$crChecked|escape}">{$crChecked|escape}</time></p>
     <ol>
       {foreach from=$crCitingWorks item=work}
         <li><a href="{$work.url|escape}" rel="external">{$work.title|escape} ↗</a>
@@ -9,8 +9,8 @@
         </li>
       {/foreach}
     </ol>
-    <p>Editors review matches from <a href="https://openalex.org/">OpenAlex</a> with reference data from <a href="https://www.crossref.org/">Crossref</a> when available.</p>
+    <p>{translate key="plugins.generic.citationReview.editorsReviewMatchesFrom"} <a href="https://openalex.org/">{translate key="plugins.generic.citationReview.openalex"}</a> {translate key="plugins.generic.citationReview.withReferenceDataFrom"} <a href="https://www.crossref.org/">{translate key="plugins.generic.citationReview.crossref"}</a> {translate key="plugins.generic.citationReview.whenAvailable"}</p>
   {else}
-    <p>No external citations have been approved yet.</p>
+    <p>{translate key="plugins.generic.citationReview.noExternalCitationsHaveBeenApprovedYet"}</p>
   {/if}
 </details>

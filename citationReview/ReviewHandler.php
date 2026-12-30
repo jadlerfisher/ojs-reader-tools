@@ -12,11 +12,11 @@ class ReviewHandler extends Handler
 {
     public $_isBackendPage = true;
     private const ACTIONS = [
-        'approve'=>'Citation approved. It now appears on the article.',
-        'decline'=>'Citation declined. Future checks will remember this decision.',
-        'withdraw'=>'Citation removed from the article and returned for review.',
-        'reopen'=>'Citation returned for review. It stays private until approved.',
-        'stale'=>'This record changed or is no longer eligible. Review the current list before deciding.'
+        'approve'=>'plugins.generic.citationReview.actions.approve',
+        'decline'=>'plugins.generic.citationReview.actions.decline',
+        'withdraw'=>'plugins.generic.citationReview.actions.withdraw',
+        'reopen'=>'plugins.generic.citationReview.actions.reopen',
+        'stale'=>'plugins.generic.citationReview.actions.stale'
     ];
 
     public function __construct(private CitationReviewPlugin $plugin)
@@ -34,7 +34,7 @@ class ReviewHandler extends Handler
     private function deny(): never
     {
         http_response_code(403);
-        exit('Verify your journal editor account and reload this page.');
+        exit(__('plugins.generic.citationReview.verifyYourJournalEditorAccountAndReload'));
     }
 
     public function index($args,$request)
@@ -60,7 +60,7 @@ class ReviewHandler extends Handler
                     header('Location: '.$return,true,303);
                     exit;
                 }
-                $error = 'Use a fresh code from your authenticator. Five unsuccessful attempts pause verification for 15 minutes.';
+                $error = __('plugins.generic.citationReview.useAFreshCodeFromYourAuthenticator');
             } else {
                 if (!SecondFactor::ready($request,$editor) || !is_string($action) || !isset(self::ACTIONS[$action])
                     || !ctype_digit((string)($_POST['candidate']??'')) || !ctype_digit((string)($_POST['revision']??''))) $this->deny();
@@ -74,7 +74,7 @@ class ReviewHandler extends Handler
         $view = TemplateManager::getManager($request);
         $view->addStyleSheet('crCitationQueue',$request->getBaseUrl().'/'.$this->plugin->getPluginPath().
             '/review.css?v='.filemtime(__DIR__.'/review.css'),['contexts'=>'backend']);
-        $view->assign(['pageTitle'=>'Citation review','jcHome'=>$home,'jcReturn'=>$return,'jcError'=>$error]);
+        $view->assign(['pageTitle'=>__('plugins.generic.citationReview.citationReview'),'jcHome'=>$home,'jcReturn'=>$return,'jcError'=>$error]);
         if (!SecondFactor::ready($request,$editor)) {
             $view->display($this->plugin->getTemplateResource('verify.tpl'));
             return;
@@ -99,11 +99,11 @@ class ReviewHandler extends Handler
             $available = $target && $target['id']==$row->submission_id;
             $entries[] = ['id'=>$row->id, 'revision'=>$row->revision, 'source'=>Queue::sourceUrl($row),
                 'title'=>$row->title,'authors'=>$row->authors,'venue'=>$row->venue,'year'=>$row->year,
-                'oa'=>$row->source_oa, 'doi'=>$row->source_doi,'targetDoi'=>$row->target_doi,'evidence'=>$row->evidence,
+                'oa'=>$row->source_oa, 'doi'=>$row->source_doi,'targetDoi'=>$row->target_doi,'evidence'=>str_starts_with($row->evidence,'DOI match.') ? __('plugins.generic.citationReview.evidence.doi') : __('plugins.generic.citationReview.evidence.lookup'),
                 'flag'=>!str_starts_with($row->evidence,'DOI match.'),
-                'article'=>$available ? $target['title'] : 'No longer published',
+                'article'=>$available ? $target['title'] : __('plugins.generic.citationReview.noLongerPublished'),
                 'url'=>$available ? $request->url(null,'article','view',[$target['path']]) : '',
-                'event'=>ucfirst($row->action??''), 'actor'=>$row->username??($row->action??'' ? 'System' : ''),
+                'event'=>ucfirst($row->action??''), 'actor'=>$row->username??($row->action??'' ? __('plugins.generic.citationReview.system') : ''),
                 'date'=>$row->changed??($filter==='pending'?$row->found_at:$row->decided_at)];
         }
         $server = ServerJob::enabled();
@@ -114,7 +114,7 @@ class ReviewHandler extends Handler
         $session->forget('crCitationNotice');
         $view->assign(['jcServer'=>$server,'jcStale'=>$server && (!$lastGood || strtotime($lastGood.' UTC') < time()-26*3600),
             'jcList'=>$entries, 'jcCounts'=>$counts+array_fill_keys(array_keys(Queue::TABS),0),
-            'jcFilter'=>$filter,'jcTabs'=>Queue::TABS,'jcLast'=>(array)$last,'jcNotice'=>$notice,'jcOffset'=>$start,
+            'jcFilter'=>$filter,'jcTabs'=>array_map(fn($key)=>__($key),Queue::TABS),'jcLast'=>(array)$last,'jcNotice'=>$notice ? __($notice) : '','jcOffset'=>$start,
             'jcLimit'=>$size,'jcMore'=>($counts[$filter]??0)>$start+$size]);
         $view->display($this->plugin->getTemplateResource('review.tpl'));
     }

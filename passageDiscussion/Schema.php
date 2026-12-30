@@ -6,9 +6,8 @@ use Illuminate\Support\Facades\DB;
 
 final class Schema
 {
-    public static function install(int $cid): void
+    public static function install(?int $cid = null): void
     {
-        if (PHP_SAPI!=='cli') throw new \LogicException('CLI only');
         if (!Tables::hasTable('pd_notes')) Tables::create('pd_notes',function($t) {
             $t->bigIncrements('id');
             foreach(['journal_id','publication_id','submission_id','author_id'] as $k) $t->unsignedBigInteger($k);
@@ -31,7 +30,9 @@ final class Schema
             $t->boolean('paused')->default(false);
             $t->dateTime('cleaned')->nullable();
         });
-        DB::table('pd_control')->insertOrIgnore(['journal_id'=>$cid,'paused'=>true]);
+        if ($cid !== null) {
+            DB::table('pd_control')->insertOrIgnore(['journal_id'=>$cid,'paused'=>true]);
+        }
         if (!Tables::hasTable('pd_grants')) Tables::create('pd_grants',function($t) {
             $t->bigIncrements('id');
             foreach(['journal_id','user_id','user_group_id','issue_id','section_id'] as $k) $t->unsignedBigInteger($k)->default(0);

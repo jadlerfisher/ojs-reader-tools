@@ -1,0 +1,524 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.passageDiscussion.aJournalEditorAccountIsRequired"
+msgstr "A journal editor account is required."
+
+msgid "plugins.generic.passageDiscussion.aVerifiedJournalManagerOrEditorIs"
+msgstr "A verified journal manager or editor is required."
+
+msgid "plugins.generic.passageDiscussion.aVerifiedJournalReaderAccountIsRequired"
+msgstr "A verified journal reader account is required."
+
+msgid "plugins.generic.passageDiscussion.account"
+msgstr "Account #"
+
+msgid "plugins.generic.passageDiscussion.activityAlert"
+msgstr "Activity alert"
+
+msgid "plugins.generic.passageDiscussion.addANote"
+msgstr "Add a note"
+
+msgid "plugins.generic.passageDiscussion.allJournalDiscussions"
+msgstr "· All journal discussions"
+
+msgid "plugins.generic.passageDiscussion.allOptions"
+msgstr "All options"
+
+msgid "plugins.generic.passageDiscussion.anIndependentAssignedEditorMustReviewThis"
+msgstr "An independent, assigned editor must review this contribution."
+
+msgid "plugins.generic.passageDiscussion.anIndependentEditorReviewsEveryNoteAnd"
+msgstr "An independent editor reviews every note and reply before others see it. Editors may decline off-topic messages, repeated posts, promotions, harassment or disclosures of personal information. They can hide a thread and its replies. Journal editors and managers may pause commenting on an account for seven days."
+
+msgid "plugins.generic.passageDiscussion.anotherEditorMustReviewYourContribution"
+msgstr "Another editor must review your contribution."
+
+msgid "plugins.generic.passageDiscussion.approve"
+msgstr "Approve"
+
+msgid "plugins.generic.passageDiscussion.approvedNotesStayWithThePublishedVersion"
+msgstr "Approved notes stay with the published version unless you withdraw them or an editor removes them. After 90 days, the journal clears the text of declined, withdrawn, hidden and spam contributions and deletes closed reports. The journal keeps moderation history for 180 days. Cleanup runs at most once a day when an editor opens the dashboard."
+
+msgid "plugins.generic.passageDiscussion.approvedOnly"
+msgstr "Approved only"
+
+msgid "plugins.generic.passageDiscussion.assignedIssues"
+msgstr "Assigned issues"
+
+msgid "plugins.generic.passageDiscussion.assignedSections"
+msgstr "Assigned sections"
+
+msgid "plugins.generic.passageDiscussion.authenticatorCode"
+msgstr "Authenticator code"
+
+msgid "plugins.generic.passageDiscussion.awaitingReview"
+msgstr "awaiting review"
+
+msgid "plugins.generic.passageDiscussion.beforeYouSubmit"
+msgstr "Before you submit"
+
+msgid "plugins.generic.passageDiscussion.cancelPause"
+msgstr "Cancel pause"
+
+msgid "plugins.generic.passageDiscussion.cancelReply"
+msgstr "Cancel reply"
+
+msgid "plugins.generic.passageDiscussion.cancelSuspension"
+msgstr "Cancel suspension"
+
+msgid "plugins.generic.passageDiscussion.challenge"
+msgstr "What is {$x} plus {$y}?"
+
+msgid "plugins.generic.passageDiscussion.checkLinks"
+msgstr "Check links ·"
+
+msgid "plugins.generic.passageDiscussion.chooseAParagraph"
+msgstr "Choose a paragraph"
+
+msgid "plugins.generic.passageDiscussion.chooseAReason"
+msgstr "Choose a reason"
+
+msgid "plugins.generic.passageDiscussion.chooseAReasonForReportingAnotherReader"
+msgstr "Choose a reason for reporting another reader’s published contribution."
+
+msgid "plugins.generic.passageDiscussion.chooseAnAvailableParagraph"
+msgstr "Choose an available paragraph."
+
+msgid "plugins.generic.passageDiscussion.chooseInTheArticle"
+msgstr "Choose in the article"
+
+msgid "plugins.generic.passageDiscussion.commentingOnThisAccountIsPausedSee"
+msgstr "Commenting on this account is paused. See the guidelines for appeals."
+
+msgid "plugins.generic.passageDiscussion.commentingSuspended"
+msgstr "Commenting suspended"
+
+msgid "plugins.generic.passageDiscussion.confirm7DaySuspension"
+msgstr "Confirm 7-day suspension"
+
+msgid "plugins.generic.passageDiscussion.confirmJournalWidePause"
+msgstr "Confirm journal-wide pause"
+
+msgid "plugins.generic.passageDiscussion.confirmTheJournalWidePauseOnThe"
+msgstr "Confirm the journal-wide pause on the discussion dashboard."
+
+msgid "plugins.generic.passageDiscussion.confirmTheSevenDaySuspensionForThis"
+msgstr "Confirm the seven-day suspension for this contribution on the discussion dashboard."
+
+msgid "plugins.generic.passageDiscussion.contactTheJournal"
+msgstr "contact the journal"
+
+msgid "plugins.generic.passageDiscussion.contribution"
+msgstr "· Contribution #"
+
+msgid "plugins.generic.passageDiscussion.contributionUnavailable"
+msgstr "Contribution unavailable."
+
+msgid "plugins.generic.passageDiscussion.dailyLimit"
+msgstr "You reached the limit of {$limit} contributions in 24 hours."
+
+msgid "plugins.generic.passageDiscussion.dailyReportLimitReachedContactTechnicalSupport"
+msgstr "Daily report limit reached. Contact technical support for urgent concerns."
+
+msgid "plugins.generic.passageDiscussion.decline"
+msgstr "Decline"
+
+msgid "plugins.generic.passageDiscussion.description"
+msgstr "Editor-moderated discussion of published HTML passages."
+
+msgid "plugins.generic.passageDiscussion.discussAPassageWithOtherReadersAn"
+msgstr "Discuss a passage with other readers. An editor reviews every note and reply before it appears."
+
+msgid "plugins.generic.passageDiscussion.discussion"
+msgstr "Discussion"
+
+msgid "plugins.generic.passageDiscussion.discussionGuidelines"
+msgstr "Discussion guidelines"
+
+msgid "plugins.generic.passageDiscussion.discussionIsTemporarilyPausedExistingNotesAre"
+msgstr "Discussion is temporarily paused. Existing notes are still available."
+
+msgid "plugins.generic.passageDiscussion.discussionSettingsAlreadyChangedReloadTheDashboard"
+msgstr "Discussion settings already changed. Reload the dashboard."
+
+msgid "plugins.generic.passageDiscussion.dismissReport"
+msgstr "Dismiss report"
+
+msgid "plugins.generic.passageDiscussion.displayName"
+msgstr "Passage Discussion"
+
+msgid "plugins.generic.passageDiscussion.enterTheCurrentSixDigitCodeFrom"
+msgstr "Enter the current six-digit code from your authenticator to access private notes and moderation controls for one hour."
+
+msgid "plugins.generic.passageDiscussion.filterContributions"
+msgstr "Filter contributions"
+
+msgid "plugins.generic.passageDiscussion.fiveContributionsAreAwaitingReviewPleaseWait"
+msgstr "Five contributions are awaiting review. Please wait for a decision."
+
+msgid "plugins.generic.passageDiscussion.forSevenDaysThisReaderCannotPost"
+msgstr "For seven days this reader cannot post notes, reply or report concerns anywhere in the journal. Other account access stays the same. This action leaves the contribution and any reports unchanged."
+
+msgid "plugins.generic.passageDiscussion.getHelpWithVerification"
+msgstr "Get help with verification"
+
+msgid "plugins.generic.passageDiscussion.guestEditor"
+msgstr "Guest editor"
+
+msgid "plugins.generic.passageDiscussion.hide"
+msgstr "Hide"
+
+msgid "plugins.generic.passageDiscussion.hideReply"
+msgstr "Hide reply"
+
+msgid "plugins.generic.passageDiscussion.hideThread"
+msgstr "Hide thread"
+
+msgid "plugins.generic.passageDiscussion.howReviewWorks"
+msgstr "How review works"
+
+msgid "plugins.generic.passageDiscussion.inReplyToAReader"
+msgstr "In reply to a reader"
+
+msgid "plugins.generic.passageDiscussion.includeNoMoreThanTwoLinks"
+msgstr "Include no more than two links."
+
+msgid "plugins.generic.passageDiscussion.invalidRequest"
+msgstr "Invalid request."
+
+msgid "plugins.generic.passageDiscussion.journalEditor"
+msgstr "Journal editor"
+
+msgid "plugins.generic.passageDiscussion.js.cancel"
+msgstr "Cancel passage selection"
+
+msgid "plugins.generic.passageDiscussion.js.notes"
+msgstr "Notes"
+
+msgid "plugins.generic.passageDiscussion.js.pick"
+msgstr "Choose ¶ {$number}"
+
+msgid "plugins.generic.passageDiscussion.js.readNotes"
+msgstr "Read notes on paragraph {$number}"
+
+msgid "plugins.generic.passageDiscussion.js.reply"
+msgstr "Your reply"
+
+msgid "plugins.generic.passageDiscussion.leaveEmpty"
+msgstr "Leave empty"
+
+msgid "plugins.generic.passageDiscussion.markAsSpam"
+msgstr "Mark as spam"
+
+msgid "plugins.generic.passageDiscussion.moderationAccessRequired"
+msgstr "Moderation access required."
+
+msgid "plugins.generic.passageDiscussion.moderator"
+msgstr "Moderator"
+
+msgid "plugins.generic.passageDiscussion.newContributionsArePausedReadersMayStill"
+msgstr "New contributions are paused. Readers may still report concerns."
+
+msgid "plugins.generic.passageDiscussion.newNotesAndRepliesArePausedYou"
+msgstr "New notes and replies are paused. You can still report a concern."
+
+msgid "plugins.generic.passageDiscussion.next"
+msgstr "Next →"
+
+msgid "plugins.generic.passageDiscussion.noActivityYet"
+msgstr "No activity yet."
+
+msgid "plugins.generic.passageDiscussion.noApprovedNotesYet"
+msgstr "No approved notes yet."
+
+msgid "plugins.generic.passageDiscussion.noContributionsAreAwaitingReview"
+msgstr "No contributions are awaiting review."
+
+msgid "plugins.generic.passageDiscussion.noContributionsMarkedAsSpam"
+msgstr "No contributions marked as spam."
+
+msgid "plugins.generic.passageDiscussion.noOneCanAddNotesOrReplies"
+msgstr "No one can add notes or replies until a journal editor or manager reopens commenting. Published notes stay visible and readers can still report concerns."
+
+msgid "plugins.generic.passageDiscussion.noOpenReportsRemain"
+msgstr "No open reports remain."
+
+msgid "plugins.generic.passageDiscussion.noUnresolvedReports"
+msgstr "No unresolved reports."
+
+msgid "plugins.generic.passageDiscussion.note"
+msgstr "Note"
+
+msgid "plugins.generic.passageDiscussion.onlyJournalLeadershipCanPauseReaderCommenting"
+msgstr "Only journal leadership can pause reader commenting."
+
+msgid "plugins.generic.passageDiscussion.onlyPlainTextIsAccepted"
+msgstr "Only plain text is accepted."
+
+msgid "plugins.generic.passageDiscussion.otherConcern"
+msgstr "Other concern"
+
+msgid "plugins.generic.passageDiscussion.paragraph"
+msgstr "Paragraph"
+
+msgid "plugins.generic.passageDiscussion.passage"
+msgstr "Passage"
+
+msgid "plugins.generic.passageDiscussion.pauseDiscussionsAcrossTheJournal"
+msgstr "Pause discussions across the journal?"
+
+msgid "plugins.generic.passageDiscussion.pauseNewComments"
+msgstr "Pause new comments"
+
+msgid "plugins.generic.passageDiscussion.pending"
+msgstr "Pending"
+
+msgid "plugins.generic.passageDiscussion.pending2"
+msgstr "pending"
+
+msgid "plugins.generic.passageDiscussion.pleaseRefreshTheDiscussionAndCompleteThe"
+msgstr "Please refresh the discussion and complete the verification question."
+
+msgid "plugins.generic.passageDiscussion.previous"
+msgstr "← Previous"
+
+msgid "plugins.generic.passageDiscussion.privacyAndRetention"
+msgstr "Privacy and retention"
+
+msgid "plugins.generic.passageDiscussion.reader"
+msgstr "Reader"
+
+msgid "plugins.generic.passageDiscussion.readerAccessAlreadyChangedReloadTheDashboard"
+msgstr "Reader access already changed. Reload the dashboard."
+
+msgid "plugins.generic.passageDiscussion.readerDiscussions"
+msgstr "Reader discussions"
+
+msgid "plugins.generic.passageDiscussion.readerNotes"
+msgstr "Reader notes"
+
+msgid "plugins.generic.passageDiscussion.readerView"
+msgstr "Reader view"
+
+msgid "plugins.generic.passageDiscussion.readersAreIdentifiedPubliclyAsReaderModerators"
+msgstr "Readers are identified publicly as Reader. Moderators display their editorial role. The journal associates contributions with your account internally. Keep sensitive and confidential material out of your notes."
+
+msgid "plugins.generic.passageDiscussion.reasonForReporting"
+msgstr "Reason for reporting"
+
+msgid "plugins.generic.passageDiscussion.reasons.abuse"
+msgstr "Harassment or abuse"
+
+msgid "plugins.generic.passageDiscussion.reasons.offtopic"
+msgstr "Off topic"
+
+msgid "plugins.generic.passageDiscussion.reasons.other"
+msgstr "Other guideline concern"
+
+msgid "plugins.generic.passageDiscussion.reasons.privacy"
+msgstr "Personal information"
+
+msgid "plugins.generic.passageDiscussion.reasons.spam"
+msgstr "Spam or promotion"
+
+msgid "plugins.generic.passageDiscussion.reloadTheDashboardAndTryAgain"
+msgstr "Reload the dashboard and try again."
+
+msgid "plugins.generic.passageDiscussion.reopenCommenting"
+msgstr "Reopen commenting"
+
+msgid "plugins.generic.passageDiscussion.reply"
+msgstr "Reply"
+
+msgid "plugins.generic.passageDiscussion.report"
+msgstr "report"
+
+msgid "plugins.generic.passageDiscussion.report2"
+msgstr "Report"
+
+msgid "plugins.generic.passageDiscussion.reportAConcernOrAppeal"
+msgstr "Report a concern or appeal"
+
+msgid "plugins.generic.passageDiscussion.reportReceived"
+msgstr "Report received"
+
+msgid "plugins.generic.passageDiscussion.reportedContributionsRemainVisibleUntilAnEditor"
+msgstr "Reported contributions remain visible until an editor hides them or marks them as spam. Dismissing a report keeps the contribution visible."
+
+msgid "plugins.generic.passageDiscussion.reports"
+msgstr "reports"
+
+msgid "plugins.generic.passageDiscussion.reportsSpamDecisionsOrBlockedAttemptsIn"
+msgstr "reports, spam decisions or blocked attempts in 30 minutes."
+
+msgid "plugins.generic.passageDiscussion.restoreCommenting"
+msgstr "Restore commenting"
+
+msgid "plugins.generic.passageDiscussion.restoreToReview"
+msgstr "Restore to review"
+
+msgid "plugins.generic.passageDiscussion.results.approve"
+msgstr "Approved. The contribution is visible to readers."
+
+msgid "plugins.generic.passageDiscussion.results.decline"
+msgstr "Declined. The contribution remains private."
+
+msgid "plugins.generic.passageDiscussion.results.dismiss"
+msgstr "Report dismissed. The contribution remains visible."
+
+msgid "plugins.generic.passageDiscussion.results.hide"
+msgstr "Hidden from readers, including replies."
+
+msgid "plugins.generic.passageDiscussion.results.pause"
+msgstr "New contributions paused. Reports remain available."
+
+msgid "plugins.generic.passageDiscussion.results.reopen"
+msgstr "New contributions reopened."
+
+msgid "plugins.generic.passageDiscussion.results.report"
+msgstr "Thank you. Your report is private and has gone to the editors."
+
+msgid "plugins.generic.passageDiscussion.results.restore"
+msgstr "Returned to the review queue for a fresh decision."
+
+msgid "plugins.generic.passageDiscussion.results.resume"
+msgstr "Commenting restored."
+
+msgid "plugins.generic.passageDiscussion.results.spam"
+msgstr "Moved to Spam and removed from the discussion."
+
+msgid "plugins.generic.passageDiscussion.results.submit"
+msgstr "Your contribution is awaiting review."
+
+msgid "plugins.generic.passageDiscussion.results.suspend"
+msgstr "Commenting paused for seven days. Other OJS access is unchanged."
+
+msgid "plugins.generic.passageDiscussion.results.withdraw"
+msgstr "Your contribution has been withdrawn."
+
+msgid "plugins.generic.passageDiscussion.reviewHistory"
+msgstr "Review history"
+
+msgid "plugins.generic.passageDiscussion.reviewInDashboard"
+msgstr "Review in dashboard →"
+
+msgid "plugins.generic.passageDiscussion.sectionEditor"
+msgstr "Section editor"
+
+msgid "plugins.generic.passageDiscussion.selectReportBeneathAContributionToSend"
+msgstr "Select Report beneath a contribution to send a private reason to the editors. A report does not automatically remove the contribution. You can also"
+
+msgid "plugins.generic.passageDiscussion.sendPrivateReport"
+msgstr "Send private report"
+
+msgid "plugins.generic.passageDiscussion.signInAndReloadThisArticleTo"
+msgstr "Sign in and reload this article to try again."
+
+msgid "plugins.generic.passageDiscussion.signInToContribute"
+msgstr "Sign in to contribute"
+
+msgid "plugins.generic.passageDiscussion.signInWithAVerifiedJournalReader"
+msgstr "Sign in with a verified journal reader account. Choose a paragraph in a published article and write up to 1,200 characters in plain text. Cite relevant sources with up to two links. We cannot accept attachments."
+
+msgid "plugins.generic.passageDiscussion.spamIsHiddenFromReadersRestoreSends"
+msgstr "Spam is hidden from readers. Restore sends a contribution back for independent review. The original replies stay hidden."
+
+msgid "plugins.generic.passageDiscussion.submitForReview"
+msgstr "Submit for review"
+
+msgid "plugins.generic.passageDiscussion.suspendTheReaderWhoWroteContribution"
+msgstr "Suspend the reader who wrote contribution #"
+
+msgid "plugins.generic.passageDiscussion.suspendThisReaderFor7Days"
+msgstr "Suspend this reader for 7 days"
+
+msgid "plugins.generic.passageDiscussion.theDiscussionIsUnavailable"
+msgstr "The discussion is unavailable."
+
+msgid "plugins.generic.passageDiscussion.theEditionChangedReloadTheArticle"
+msgstr "The edition changed. Reload the article."
+
+msgid "plugins.generic.passageDiscussion.theParentIsNoLongerVisible"
+msgstr "The parent is no longer visible."
+
+msgid "plugins.generic.passageDiscussion.thereAreNoApprovedContributionsYet"
+msgstr "There are no approved contributions yet."
+
+msgid "plugins.generic.passageDiscussion.thisContributionHasAlreadyChangedReloadThe"
+msgstr "This contribution has already changed. Reload the queue."
+
+msgid "plugins.generic.passageDiscussion.timesAreInUTCAccountNumbersAre"
+msgstr "Times are in UTC. Account numbers are visible only to authorized moderators."
+
+msgid "plugins.generic.passageDiscussion.toRaiseAConcernOrRequestAnother"
+msgstr "to raise a concern or request another review. Include the article title, paragraph number and the reason for your request."
+
+msgid "plugins.generic.passageDiscussion.toSubmitNotesYouNeedAVerified"
+msgstr "To submit notes, you need a verified account with the reader role for this journal."
+
+msgid "plugins.generic.passageDiscussion.tooManyRequestsPleaseTryAgainIn"
+msgstr "Too many requests. Please try again in one minute."
+
+msgid "plugins.generic.passageDiscussion.upTo1200CharactersAndTwo"
+msgstr "Up to 1,200 characters and two links. An editor reviews every note and reply. The journal retains your account ID. Public notes show “Reader” or your moderator role."
+
+msgid "plugins.generic.passageDiscussion.useANoteToAskAQuestion"
+msgstr "Use a note to ask a question, offer evidence or share another reading of a passage. Challenge ideas respectfully. Explain how your point connects to the work."
+
+msgid "plugins.generic.passageDiscussion.verification"
+msgstr "Verification ·"
+
+msgid "plugins.generic.passageDiscussion.verificationFailedUseANewCodeAfter"
+msgstr "Verification failed. Use a new code. After five failed codes, wait 15 minutes."
+
+msgid "plugins.generic.passageDiscussion.verify"
+msgstr "Verify"
+
+msgid "plugins.generic.passageDiscussion.verifyYourEditorAccount"
+msgstr "Verify your editor account"
+
+msgid "plugins.generic.passageDiscussion.views.approved"
+msgstr "Approved"
+
+msgid "plugins.generic.passageDiscussion.views.history"
+msgstr "Moderation history"
+
+msgid "plugins.generic.passageDiscussion.views.pending"
+msgstr "Awaiting review"
+
+msgid "plugins.generic.passageDiscussion.views.reported"
+msgstr "Reported"
+
+msgid "plugins.generic.passageDiscussion.views.spam"
+msgstr "Spam"
+
+msgid "plugins.generic.passageDiscussion.waitOneMinuteBetweenContributions"
+msgstr "Wait one minute between contributions."
+
+msgid "plugins.generic.passageDiscussion.waitOneMinuteBetweenContributionsDuringThe"
+msgstr "Wait one minute between contributions. During the first seven days of your account, you can submit two notes or replies in 24 hours. After that, the limit is ten. Up to five may await review at a time across the journal."
+
+msgid "plugins.generic.passageDiscussion.withdraw"
+msgstr "Withdraw"
+
+msgid "plugins.generic.passageDiscussion.writeBetween1And1200Characters"
+msgstr "Write between 1 and 1,200 characters."
+
+msgid "plugins.generic.passageDiscussion.you"
+msgstr "You ·"
+
+msgid "plugins.generic.passageDiscussion.youAlreadyReportedThisContribution"
+msgstr "You already reported this contribution."
+
+msgid "plugins.generic.passageDiscussion.youAlreadySubmittedThisText"
+msgstr "You already submitted this text."
+
+msgid "plugins.generic.passageDiscussion.yourDiscussionPrivilegesArePausedContactThe"
+msgstr "Your discussion privileges are paused. Contact the journal to appeal."
+
+msgid "plugins.generic.passageDiscussion.yourNote"
+msgstr "Your note"

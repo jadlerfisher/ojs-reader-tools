@@ -10,8 +10,30 @@ use PKP\plugins\Hook;
 /** Reader discussion is opt-in on the journal host and closed elsewhere. */
 class PassageDiscussionPlugin extends GenericPlugin
 {
-    public function getDisplayName() { return 'Passage Discussion'; }
-    public function getDescription() { return 'Editor-moderated discussion of published HTML passages.'; }
+    public function getDisplayName() { return __('plugins.generic.passageDiscussion.displayName'); }
+    public function getDescription() { return __('plugins.generic.passageDiscussion.description'); }
+
+    /** The Gallery installer runs this migration before any journal is enabled. */
+    public function getInstallMigration(): \Illuminate\Database\Migrations\Migration
+    {
+        return new class extends \Illuminate\Database\Migrations\Migration {
+            public function up(): void
+            {
+                Schema::install();
+            }
+        };
+    }
+
+    /** Also support manual copies and journals added after the initial install. */
+    public function setEnabled($enabled)
+    {
+        $cid = (int) $this->getCurrentContextId();
+        if ($enabled && $cid) {
+            Schema::install($cid);
+            $this->updateSetting($cid, 'initialized', true, 'bool');
+        }
+        parent::setEnabled($enabled);
+    }
 
     public function register($category,$path,$mainContextId=null)
     {
@@ -51,7 +73,7 @@ class PassageDiscussionPlugin extends GenericPlugin
         if (!$this->canReview($request)) return false;
         $view=TemplateManager::getManager($request);
         $menu=$view->getState('menu')??[];
-        $menu['pdNotes']=['name'=>'Reader discussions','icon'=>'ReviewAssignments',
+        $menu['pdNotes']=['name'=>__('plugins.generic.passageDiscussion.readerDiscussions'),'icon'=>'ReviewAssignments',
             'url'=>$request->url(null,'readerNotes','index'),
             'isCurrent'=>$request->getRequestedPage()==='readerNotes'];
         $view->setState(['menu'=>$menu]);
@@ -117,7 +139,7 @@ class PassageDiscussionPlugin extends GenericPlugin
         $url=$req->url(null,'article','view',[$article->getBestId()]);
         if ($uid) header('Cache-Control: private, no-store');
         if (($_SERVER['REQUEST_METHOD']??'GET')==='POST' && isset($_POST['pdAction'])) {
-            if (!$uid || !$req->checkCSRF()) $this->deny(403,'Sign in and reload this article to try again.');
+            if (!$uid || !$req->checkCSRF()) $this->deny(403,__('plugins.generic.passageDiscussion.signInAndReloadThisArticleTo'));
             $ctx=$scope+['issue_id'=>$issueId,'section_id'=>$sectionId];
             $action=$_POST['pdAction'];
             try {
@@ -164,8 +186,8 @@ class PassageDiscussionPlugin extends GenericPlugin
         $view->assign('pdNotes',[
             'url'=>$url,'version'=>$pub->getId(),'reader'=>$reader&&!$paused,'mayReport'=>$reader,'paused'=>$paused,'suspended'=>$uid&&$a->suspended(),'editor'=>$editor,'signedIn'=>(bool)$uid,
             'preview'=>$preview,'dashboard'=>!$preview&&$assigned?$req->url(null,'readerNotes','index'):null,
-            'threads'=>$threads,'pending'=>$pending,'count'=>$total,'message'=>DiscussionRules::RESULTS[$message]??'',
-            'guidelines'=>$req->url(null,'discussionGuidelines','index'),'reasons'=>DiscussionRules::REASONS,
+            'threads'=>$threads,'pending'=>$pending,'count'=>$total,'message'=>isset(DiscussionRules::RESULTS[$message]) ? __(DiscussionRules::RESULTS[$message]) : '',
+            'guidelines'=>$req->url(null,'discussionGuidelines','index'),'reasons'=>array_map(fn($key)=>__($key),DiscussionRules::REASONS),
             'check'=>$reader?DiscussionRules::puzzle($req->getSession(),$a):null,
             'passages'=>$reader&&!$paused?$passages:[],'login'=>$req->url(null,'login',null,null,['source'=>$url.'#pd-discussion'])
         ]);

@@ -29,13 +29,13 @@ final class Access
         foreach($roles as $r) {
             if ((int)$r->role_id===Role::ROLE_ID_READER) $this->reader=$this->verified;
             if (!$this->verified) continue;
-            if ((int)$r->role_id===Role::ROLE_ID_MANAGER) $this->global='Journal editor';
+            if ((int)$r->role_id===Role::ROLE_ID_MANAGER) $this->global=__('plugins.generic.passageDiscussion.journalEditor');
             if ((int)$r->role_id!==Role::ROLE_ID_SUB_EDITOR) continue;
             $rows=DB::table('pd_grants')->where(['journal_id'=>$cid,'user_id'=>$uid,'user_group_id'=>$r->user_group_id])
                 ->where('until','>',gmdate('Y-m-d H:i:s'))->get();
             foreach($rows as $row) {
-                if ($row->issue_id && !$row->section_id) $this->issues[$row->issue_id]='Guest editor';
-                if ($row->section_id && !$row->issue_id) $this->sections[$row->section_id]='Section editor';
+                if ($row->issue_id && !$row->section_id) $this->issues[$row->issue_id]=__('plugins.generic.passageDiscussion.guestEditor');
+                if ($row->section_id && !$row->issue_id) $this->sections[$row->section_id]=__('plugins.generic.passageDiscussion.sectionEditor');
             }
         }
     }

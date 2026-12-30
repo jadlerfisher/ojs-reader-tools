@@ -9,8 +9,8 @@ use PKP\plugins\Hook;
 
 class IssueSideMenuPlugin extends GenericPlugin
 {
-    public function getDisplayName() { return 'Issue Side Menu'; }
-    public function getDescription() { return 'Navigate articles in the current issue by section, with previous and next links.'; }
+    public function getDisplayName() { return __('plugins.generic.issueSideMenu.displayName'); }
+    public function getDescription() { return __('plugins.generic.issueSideMenu.description'); }
 
     public function register($category,$path,$mainContextId=null)
     {
@@ -73,7 +73,7 @@ class IssueSideMenuPlugin extends GenericPlugin
             $sections = [];
             $start = 1;
             foreach (array_filter($groups) as $id => $entries) {
-                $sections[] = ['id' => $id, 'title' => $titles[$id] ?? 'Articles', 'start' => $start, 'articles' => $entries];
+                $sections[] = ['id' => $id, 'title' => $titles[$id] ?? __('plugins.generic.issueSideMenu.articles'), 'start' => $start, 'articles' => $entries];
                 $start += count($entries);
             }
             $view->assign('ismSections', $sections);

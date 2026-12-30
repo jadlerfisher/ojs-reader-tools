@@ -10,8 +10,30 @@ use Illuminate\Support\Facades\DB;
 
 class CitationReviewPlugin extends GenericPlugin
 {
-    public function getDisplayName() { return 'Citation Review'; }
-    public function getDescription() { return 'Review external citations before listing them in the journal reader.'; }
+    public function getDisplayName() { return __('plugins.generic.citationReview.displayName'); }
+    public function getDescription() { return __('plugins.generic.citationReview.description'); }
+
+    /** The Gallery installer runs this migration before any journal is enabled. */
+    public function getInstallMigration(): \Illuminate\Database\Migrations\Migration
+    {
+        return new class extends \Illuminate\Database\Migrations\Migration {
+            public function up(): void
+            {
+                Queue::install();
+            }
+        };
+    }
+
+    /** Also support manual copies and journals added after the initial install. */
+    public function setEnabled($enabled)
+    {
+        $cid = (int) $this->getCurrentContextId();
+        if ($enabled && $cid) {
+            Queue::install();
+            $this->updateSetting($cid, 'initialized', true, 'bool');
+        }
+        parent::setEnabled($enabled);
+    }
 
     public function register($category, $path, $mainContextId = null)
     {
@@ -46,7 +68,7 @@ class CitationReviewPlugin extends GenericPlugin
         if (!$this->editor($request)) return false;
         $view = TemplateManager::getManager($request);
         $menu = $view->getState('menu') ?? [];
-        $menu['citationReview'] = ['name'=>'Citation review', 'icon'=>'ReviewAssignments',
+        $menu['citationReview'] = ['name'=>__('plugins.generic.citationReview.citationReview'), 'icon'=>'ReviewAssignments',
             'url'=>$request->url(null,'citationReview','index'),
             'isCurrent'=>$request->getRequestedPage()==='citationReview'];
         $view->setState(['menu'=>$menu]);

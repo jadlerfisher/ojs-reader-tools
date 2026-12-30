@@ -1,5 +1,17 @@
 # Testing and release checklist
 
+## Checks for 1.0.1.0
+
+Automated checks used a disposable OJS 3.5.0-7 site with the default theme, PHP 8.3, MariaDB 10.11, English and synthetic publications. An isolated second Gallery feed served the candidate packages locally. The public PKP Gallery was unchanged.
+
+- Installed each compressed archive via **Plugin Gallery → Install**. Enabled all three from **Installed Plugins**. Checked per-journal initialization and confirmed that new discussions were paused.
+- Uploaded Issue Side Menu 1.0.0.0 using **Upload A New Plugin** and upgraded it to 1.0.1.0 through the test Gallery. Verified the current article number and issue size.
+- Used Inline HTML Galley 1.4.0.2. Verified separate editor authenticator checks, reopening discussion, reader submission, moderation, public visibility after approval and the paragraph link.
+- Approved a citation discovered with simulated API responses. Repeated initialization and discovery. Checked that the stored record was recognized and that sandbox mode prevented a live scan.
+- Checked the three plugins alone, menu with citations and all three together at 390 and 1440 pixels. Tested private routes, public guidelines, PHP and JavaScript syntax, offline assertions and translation keys.
+
+The maintainer still needs to review the source and repeat the relevant checks on staging. Live API access, scheduled jobs, other themes, other OJS versions and upgrades of the two review plugins are unverified.
+
 ## Checks for 1.0.0.0
 
 A disposable OJS 3.5.0-7 installation used PHP 8.3, MariaDB 10.11, the default theme, two journal contexts and fictional articles. The test journal used a non-default context ID. The reader screenshots in this repository come from that installation.

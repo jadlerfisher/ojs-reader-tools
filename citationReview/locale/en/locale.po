@@ -1,0 +1,203 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.citationReview.actions.approve"
+msgstr "Citation approved. It now appears on the article."
+
+msgid "plugins.generic.citationReview.actions.decline"
+msgstr "Citation declined. Future checks will remember this decision."
+
+msgid "plugins.generic.citationReview.actions.reopen"
+msgstr "Citation returned for review. It stays private until approved."
+
+msgid "plugins.generic.citationReview.actions.stale"
+msgstr "This record changed or is no longer eligible. Review the current list before deciding."
+
+msgid "plugins.generic.citationReview.actions.withdraw"
+msgstr "Citation removed from the article and returned for review."
+
+msgid "plugins.generic.citationReview.alreadyRecorded"
+msgstr "already recorded ·"
+
+msgid "plugins.generic.citationReview.approve"
+msgstr "Approve"
+
+msgid "plugins.generic.citationReview.authenticatorCode"
+msgstr "Authenticator code"
+
+msgid "plugins.generic.citationReview.citationReview"
+msgstr "Citation review"
+
+msgid "plugins.generic.citationReview.citationStatus"
+msgstr "Citation status"
+
+msgid "plugins.generic.citationReview.citedBy"
+msgstr "Cited by"
+
+msgid "plugins.generic.citationReview.cites"
+msgstr "Cites"
+
+msgid "plugins.generic.citationReview.confirmAndApprove"
+msgstr "Confirm and approve"
+
+msgid "plugins.generic.citationReview.confirmTheSourceCitesThisPublicationApproval"
+msgstr "Confirm the source cites this publication. Approval makes it visible immediately."
+
+msgid "plugins.generic.citationReview.crossref"
+msgstr "Crossref"
+
+msgid "plugins.generic.citationReview.decline"
+msgstr "Decline"
+
+msgid "plugins.generic.citationReview.description"
+msgstr "Review external citations before listing them in the journal reader."
+
+msgid "plugins.generic.citationReview.discoveryOff"
+msgstr "Discovery off"
+
+msgid "plugins.generic.citationReview.discoveryStatus"
+msgstr "Discovery status"
+
+msgid "plugins.generic.citationReview.displayName"
+msgstr "Citation Review"
+
+msgid "plugins.generic.citationReview.doisIndexed"
+msgstr "DOIs indexed"
+
+msgid "plugins.generic.citationReview.editorsReviewMatchesFrom"
+msgstr "Editors review matches from"
+
+msgid "plugins.generic.citationReview.enterTheSixDigitCodeFromYour"
+msgstr "Enter the six-digit code from your authenticator. Citation review stays unlocked for one hour."
+
+msgid "plugins.generic.citationReview.evidence.doi"
+msgstr "DOI match. The Crossref reference list includes the exact target DOI."
+
+msgid "plugins.generic.citationReview.evidence.lookup"
+msgstr "OpenAlex match. Check the citing work’s bibliography for the target author and title."
+
+msgid "plugins.generic.citationReview.internalLinksExcluded"
+msgstr "internal links excluded"
+
+msgid "plugins.generic.citationReview.journalServer"
+msgstr "Journal server"
+
+msgid "plugins.generic.citationReview.lastCheck"
+msgstr "Last check"
+
+msgid "plugins.generic.citationReview.lastCheckFailed"
+msgstr "Last check failed"
+
+msgid "plugins.generic.citationReview.latestApproval"
+msgstr "Latest approval"
+
+msgid "plugins.generic.citationReview.new"
+msgstr "new ·"
+
+msgid "plugins.generic.citationReview.newMatch"
+msgstr "New match"
+
+msgid "plugins.generic.citationReview.nextPage"
+msgstr "Next page →"
+
+msgid "plugins.generic.citationReview.noEntriesInThisView"
+msgstr "No entries in this view."
+
+msgid "plugins.generic.citationReview.noExternalCitationsHaveBeenApprovedYet"
+msgstr "No external citations have been approved yet."
+
+msgid "plugins.generic.citationReview.noLongerPublished"
+msgstr "No longer published"
+
+msgid "plugins.generic.citationReview.noSuccessfulServerCheckInTheLast"
+msgstr "No successful server check in the last 26 hours. Check the citation task on your server."
+
+msgid "plugins.generic.citationReview.of"
+msgstr "of"
+
+msgid "plugins.generic.citationReview.onPublishedArticles"
+msgstr "on published articles."
+
+msgid "plugins.generic.citationReview.onlyApprovedWorksAppearUnder"
+msgstr "Only approved works appear under"
+
+msgid "plugins.generic.citationReview.openalex"
+msgstr "OpenAlex"
+
+msgid "plugins.generic.citationReview.openalex2"
+msgstr "OpenAlex ↗"
+
+msgid "plugins.generic.citationReview.openalexDiscoveryIsEnabledTheServerScheduler"
+msgstr "OpenAlex discovery is enabled. The server scheduler controls the check time."
+
+msgid "plugins.generic.citationReview.previousPage"
+msgstr "← Previous page"
+
+msgid "plugins.generic.citationReview.publishedCitation"
+msgstr "Published citation"
+
+msgid "plugins.generic.citationReview.publishedCitationsAreUnchanged"
+msgstr "· Published citations are unchanged."
+
+msgid "plugins.generic.citationReview.publisher"
+msgstr "Publisher ↗"
+
+msgid "plugins.generic.citationReview.returnToReview"
+msgstr "Return to review"
+
+msgid "plugins.generic.citationReview.reviewBeforeApproving"
+msgstr "Review before approving"
+
+msgid "plugins.generic.citationReview.scheduledDiscoveryIsDisabledYouCanStill"
+msgstr "Scheduled discovery is disabled. You can still review existing matches."
+
+msgid "plugins.generic.citationReview.system"
+msgstr "System"
+
+msgid "plugins.generic.citationReview.tabs.approved"
+msgstr "Approved"
+
+msgid "plugins.generic.citationReview.tabs.declined"
+msgstr "Declined"
+
+msgid "plugins.generic.citationReview.tabs.history"
+msgstr "History"
+
+msgid "plugins.generic.citationReview.tabs.pending"
+msgstr "Awaiting review"
+
+msgid "plugins.generic.citationReview.useAFreshCodeFromYourAuthenticator"
+msgstr "Use a fresh code from your authenticator. Five unsuccessful attempts pause verification for 15 minutes."
+
+msgid "plugins.generic.citationReview.utc"
+msgstr "UTC"
+
+msgid "plugins.generic.citationReview.verify"
+msgstr "Verify"
+
+msgid "plugins.generic.citationReview.verifyBibliography"
+msgstr "Verify bibliography"
+
+msgid "plugins.generic.citationReview.verifyYourEditorAccount"
+msgstr "Verify your editor account"
+
+msgid "plugins.generic.citationReview.verifyYourJournalEditorAccountAndReload"
+msgstr "Verify your journal editor account and reload this page."
+
+msgid "plugins.generic.citationReview.waitingForTheFirstCheck"
+msgstr "Waiting for the first check"
+
+msgid "plugins.generic.citationReview.whenAvailable"
+msgstr "when available."
+
+msgid "plugins.generic.citationReview.withReferenceDataFrom"
+msgstr "with reference data from"
+
+msgid "plugins.generic.citationReview.withdrawFromArticle"
+msgstr "Withdraw from article"
+
+msgid "plugins.generic.citationReview.youReUpToDateNewMatches"
+msgstr "You’re up to date. New matches will appear here after the next check."

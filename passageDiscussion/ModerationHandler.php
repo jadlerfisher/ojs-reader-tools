@@ -51,7 +51,7 @@ class ModerationHandler extends Handler
         header('Cache-Control: private, no-store');
         if (!$this->plugin->canReview($request)) {
             http_response_code(403);
-            exit('A journal editor account is required.');
+            exit(__('plugins.generic.passageDiscussion.aJournalEditorAccountIsRequired'));
         }
         $this->setupTemplate($request);
         $view=TemplateManager::getManager($request);
@@ -61,14 +61,14 @@ class ModerationHandler extends Handler
         $home=$request->url(null,'readerNotes','index');
         $view->addStyleSheet('pdReview',$request->getBaseUrl().'/'.$this->plugin->getPluginPath().
             '/moderation.css?v='.filemtime(__DIR__.'/moderation.css'),['contexts'=>'backend']);
-        $view->assign(['pageTitle'=>'Reader discussions','jnHome'=>$home]);
+        $view->assign(['pageTitle'=>__('plugins.generic.passageDiscussion.readerDiscussions'),'jnHome'=>$home]);
         $error='';
         if (($_SERVER['REQUEST_METHOD']??'GET')==='POST') {
-            if (!$request->checkCSRF()) { http_response_code(403);exit('Reload the dashboard and try again.'); }
+            if (!$request->checkCSRF()) { http_response_code(403);exit(__('plugins.generic.passageDiscussion.reloadTheDashboardAndTryAgain')); }
             $op=$_POST['op']??'';
             if ($op==='verify') {
                 if (!SecondFactor::confirm($request,$a,is_string($_POST['otp']??null)?trim($_POST['otp']):'')) {
-                    $error='Verification failed. Use a new code. After five failed codes, wait 15 minutes.';
+                    $error=__('plugins.generic.passageDiscussion.verificationFailedUseANewCodeAfter');
                 } else { header('Location: '.$home,true,303);exit; }
             } elseif ($a->global && SecondFactor::ready($request,$a) && in_array($op,['pause','reopen'],true)) {
                 try {
@@ -79,7 +79,7 @@ class ModerationHandler extends Handler
                 }
                 $session->put('pdReviewResult',$op);
                 header('Location: '.$home,true,303);exit;
-            } else { http_response_code(403);exit('Moderation access required.'); }
+            } else { http_response_code(403);exit(__('plugins.generic.passageDiscussion.moderationAccessRequired')); }
         }
         if (!SecondFactor::ready($request,$a)) {
             $view->assign(['jnError'=>$error]);
@@ -134,18 +134,19 @@ class ModerationHandler extends Handler
             $article=$articles[$row->publication_id];
             $passage=$article['passages'][$row->passage]??null;
             if (!$passage) continue;
-            $flags=($reports[$row->id]??collect())->map(fn($r)=>DiscussionRules::REASONS[$r->reason]??'Other concern')->all();
+            $flags=($reports[$row->id]??collect())->map(fn($r)=>isset(DiscussionRules::REASONS[$r->reason]) ? __(DiscussionRules::REASONS[$r->reason]) : __('plugins.generic.passageDiscussion.otherConcern'))->all();
             $items[]=['id'=>$row->id,'version'=>$row->publication_id,'own'=>$row->author_id==$a->uid,
                 'moderator'=>$author->label($row->issue_id,$row->section_id),'staff'=>$author->staff(),
                 'suspended'=>$author->suspended(),'links'=>$row->links,'reports'=>array_count_values($flags),
                 'date'=>gmdate('j M Y',strtotime($row->posted.' UTC')),'message'=>$row->body,'parent'=>$row->original,
                 'title'=>$article['title'],'url'=>$article['url'],'passage'=>$passage,'thread'=>$row->parent_id?:$row->id];
         }
-        $message=DiscussionRules::RESULTS[$session->get('pdReviewResult')]??'';
+        $notice=DiscussionRules::RESULTS[$session->get('pdReviewResult')]??null;
+        $message=$notice ? __($notice) : '';
         $session->forget('pdReviewResult');
         $view->assign(['jnItems'=>$items,'jnCounts'=>$counts,'jnFilter'=>$filter,'jnResult'=>$message,
-            'jnStaff'=>$a->global,'jnPaused'=>$a->paused(),'jnViews'=>DiscussionRules::VIEWS,'jnEvents'=>$events,
-            'jnOffset'=>$offset,'jnAlerts'=>$recent,'jnScope'=>$a->global??($a->issues?'Assigned issues':'Assigned sections')]);
+            'jnStaff'=>$a->global,'jnPaused'=>$a->paused(),'jnViews'=>array_map(fn($key)=>__($key),DiscussionRules::VIEWS),'jnEvents'=>$events,
+            'jnOffset'=>$offset,'jnAlerts'=>$recent,'jnScope'=>$a->global??($a->issues?__('plugins.generic.passageDiscussion.assignedIssues'):__('plugins.generic.passageDiscussion.assignedSections'))]);
         $view->display($this->plugin->getTemplateResource('moderation.tpl'));
     }
 }

@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.issueSideMenu.articles"
+msgstr "Articles"
+
+msgid "plugins.generic.issueSideMenu.continueReading"
+msgstr "Continue reading"
+
+msgid "plugins.generic.issueSideMenu.description"
+msgstr "Navigate articles in the current issue by section, with previous and next links."
+
+msgid "plugins.generic.issueSideMenu.displayName"
+msgstr "Issue Side Menu"
+
+msgid "plugins.generic.issueSideMenu.exploreThisIssue"
+msgstr "Explore this issue"
+
+msgid "plugins.generic.issueSideMenu.inThisIssue"
+msgstr "In this issue"
+
+msgid "plugins.generic.issueSideMenu.issueContents"
+msgstr "Issue contents"
+
+msgid "plugins.generic.issueSideMenu.nextArticle"
+msgstr "Next article →"
+
+msgid "plugins.generic.issueSideMenu.position"
+msgstr "{$position} of {$total}"
+
+msgid "plugins.generic.issueSideMenu.previousArticle"
+msgstr "← Previous article"
+
+msgid "plugins.generic.issueSideMenu.readingNow"
+msgstr "Reading now"

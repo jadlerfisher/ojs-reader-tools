@@ -2,16 +2,18 @@
 
 Discover papers that cite your journal and let an editor check each match. Readers see only approved works in the **Cited by** panel. This plugin works independently of Passage Discussion, Issue Side Menu and OJS’s **How to Cite** tools.
 
-[Download Citation Review 1.0](https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/main/downloads/citationReview-1.0.0.0.tar.gz) · [See a published example](https://github.com/jadlerfisher/ojs-reader-tools/blob/main/docs/reader.png)
+[Download Citation Review 1.0.1.0](https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/gallery-candidates/downloads/citationReview-1.0.1.0.tar.gz) · [See a published example](https://github.com/jadlerfisher/ojs-reader-tools/blob/main/docs/reader.png)
 
 ## Install and verify
 
 Tested on OJS 3.5.0-7, PHP 8.3 with cURL and mbstring, MariaDB 10.11 and the default theme. Use a staging copy and back up the files, database, configuration and encryption key. Use HTTPS on live journals and keep authenticated and dashboard responses out of shared caches. You need published DOIs, private terminal access, an email-verified OJS manager or journal editor with the manager role, and a time-based authenticator app.
 
+If you already installed this version from a Gallery, skip the upload and manual extraction. Continue with step 2. OJS creates the tables during installation and initializes the journal on first enable. Running `init` first also prepares the journal while the plugin is disabled. Repeating it preserves existing records.
+
 1. A site administrator can upload the compressed archive under **Settings → Website → Plugins → Installed Plugins → Upload a New Plugin**. Leave the plugin disabled during setup. If uploads are unavailable, use these two commands from the OJS root for a fresh manual installation instead.
 
    ```sh
-   tar -xzf /path/to/citationReview-1.0.0.0.tar.gz -C plugins/generic
+   tar -xzf /path/to/citationReview-1.0.1.0.tar.gz -C plugins/generic
    php lib/pkp/tools/installPluginVersion.php plugins/generic/citationReview/version.xml
    ```
 
@@ -74,4 +76,4 @@ If **Cited by** is missing, check the article’s current DOI, issue status and 
 
 To pause discovery for one journal, stop its scheduled job. To remove the reader and dashboard controls, disable the plugin. Existing records remain in the database.
 
-Released under [GPLv3](LICENSE). The bundled authenticator library is [MIT licensed](lib/totp/LICENSE).
+Released under [GPLv3](LICENSE). The bundled subset of [RobThree/TwoFactorAuth 3.0.3](https://github.com/RobThree/TwoFactorAuth/tree/v3.0.3) is [MIT licensed](lib/totp/LICENSE). The included classes use a plugin-specific namespace so either plugin can run independently. No code is downloaded at runtime.

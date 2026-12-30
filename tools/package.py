@@ -29,7 +29,7 @@ for name in ("citationReview", "issueSideMenu", "passageDiscussion"):
                     info.mode = 0o755
                     archive.addfile(info)
                     continue
-                if f.suffix not in {".php", ".xml", ".tpl", ".js", ".css", ".md"} and f.name != "LICENSE":
+                if f.suffix not in {".php", ".xml", ".po", ".tpl", ".js", ".css", ".md"} and f.name != "LICENSE":
                     raise ValueError(f"Unexpected file: {f}")
                 data = f.read_bytes().replace(b"\r\n", b"\n")
                 info.size = len(data)
@@ -38,6 +38,8 @@ for name in ("citationReview", "issueSideMenu", "passageDiscussion"):
     with tarfile.open(package) as archive:
         assert archive.getmember(f"{name}/version.xml").isfile()
         assert all(item.name.split("/")[0] == name for item in archive)
-    checksums.append(f"{hashlib.sha256(package.read_bytes()).hexdigest()}  {package.name}\n")
+
     print(package.name)
+for package in sorted(DIST.glob("*.tar.gz")):
+    checksums.append(f"{hashlib.sha256(package.read_bytes()).hexdigest()}  {package.name}\n")
 (DIST / "SHA256SUMS").write_text("".join(checksums), encoding="ascii", newline="\n")

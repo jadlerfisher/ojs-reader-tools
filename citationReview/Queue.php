@@ -7,11 +7,10 @@ use Illuminate\Support\Facades\Schema;
 
 final class Queue
 {
-    public const TABS = ['pending'=>'Awaiting review','approved'=>'Approved','declined'=>'Declined','history'=>'History'];
+    public const TABS = ['pending'=>'plugins.generic.citationReview.tabs.pending','approved'=>'plugins.generic.citationReview.tabs.approved','declined'=>'plugins.generic.citationReview.tabs.declined','history'=>'plugins.generic.citationReview.tabs.history'];
 
     public static function install(): void
     {
-        if (PHP_SAPI !== 'cli') throw new \LogicException();
         if (!Schema::hasTable('cr_members')) Schema::create('cr_members',function($t) {
             $t->unsignedBigInteger('journal_id');
             $t->unsignedBigInteger('user_id');
