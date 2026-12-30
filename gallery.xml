@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<plugins xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca plugins.xsd">
+
+	<plugin category="generic" product="issueSideMenu">
+		<name locale="en">Issue Side Menu</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/058dc66ba5532dc3a8c41aef0cc953dd0788efe8/issueSideMenu</homepage>
+		<summary locale="en">Browse a published issue from an article page.</summary>
+		<description locale="en">Readers see the issue grouped by section, their current article and links to neighboring articles. The menu folds on smaller screens. It uses local issue metadata and requires no service or scheduled task.</description>
+		<installation locale="en">Enable the plugin under Generic Plugins and open an article in a published issue.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.1.0" md5="450be76cca98acfec9b8989f36633c6c">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/058dc66ba5532dc3a8c41aef0cc953dd0788efe8/downloads/issueSideMenu-1.0.1.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">Initial Gallery candidate with English translation files. Enable the plugin under Generic Plugins and open an article in a published issue.</description>
+		</release>
+	</plugin>
+
+	<plugin category="generic" product="passageDiscussion">
+		<name locale="en">Passage Discussion</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/058dc66ba5532dc3a8c41aef0cc953dd0788efe8/passageDiscussion</homepage>
+		<summary locale="en">Add moderated discussion to paragraphs in inline HTML articles.</summary>
+		<description locale="en">Verified readers can annotate paragraphs, reply and report notes. Editors review contributions before publication. Notes stay in the journal database. New journals start with posting paused.</description>
+		<installation locale="en">Requires Inline HTML Galley and published HTML galleys. Use the PHP command line to enroll a verified editor with an authenticator before opening discussion. See the plugin guide.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.1.0" md5="9edee7c8a7a60854cc347f90d9851764">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/058dc66ba5532dc3a8c41aef0cc953dd0788efe8/downloads/passageDiscussion-1.0.1.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">Initial Gallery candidate with English translation files. Requires Inline HTML Galley and published HTML galleys. Use the PHP command line to enroll a verified editor with an authenticator before opening discussion. See the plugin guide.</description>
+		</release>
+	</plugin>
+
+	<plugin category="generic" product="citationReview">
+		<name locale="en">Citation Review</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/058dc66ba5532dc3a8c41aef0cc953dd0788efe8/citationReview</homepage>
+		<summary locale="en">Review incoming citations before showing them in a Cited by panel.</summary>
+		<description locale="en">Editors approve or decline matches for published articles with DOIs. Optional server scans send public DOIs and work identifiers to OpenAlex and look up references in Crossref. Readers do not trigger scans.</description>
+		<installation locale="en">Use the PHP command line to enroll a verified editor with an authenticator. Discovery requires cURL, an OpenAlex API key and a scheduled command. Check API quotas and terms. See the plugin guide.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.1.0" md5="4e32abf8b073c2844f40399de5790411">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/058dc66ba5532dc3a8c41aef0cc953dd0788efe8/downloads/citationReview-1.0.1.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">Initial Gallery candidate with English translation files. Use the PHP command line to enroll a verified editor with an authenticator. Discovery requires cURL, an OpenAlex API key and a scheduled command. Check API quotas and terms. See the plugin guide.</description>
+		</release>
+	</plugin>
+</plugins>

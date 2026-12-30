@@ -25,6 +25,23 @@ You can use these archives without a Plugin Gallery listing. If you have a hoste
 3. For Passage Discussion or Citation Review, complete the guide’s initialization and authenticator steps before enabling the plugin. Each uses its own enrollment. Select the journal you want and enable the plugin under **Generic Plugins**.
 4. Open a published article in a private browser window. Check the result against the guide, including the public view before and after any editorial decision.
 
+## Test through the OJS Plugin Gallery
+
+The three candidates are available through an optional catalog for **OJS 3.5.0-7**. They have not been submitted to PKP. The manual upload above works without any change to your site's catalog.
+
+1. On a staging server, review [the catalog](gallery.xml) and its package sources first. Only add catalogs you trust. Back up `config.inc.php` and record your existing `plugin_gallery_urls` setting.
+2. In the existing `[security]` section, use a single active setting. The example keeps PKP’s default Gallery and adds the review catalog. If your site uses other catalogs, preserve their URLs and append only the new one. Skip this step if another catalog already provides any of these three plugins.
+
+   ```ini
+   plugin_gallery_urls = '["https://pkp.sfu.ca/ojs/xml/plugins.xml","https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/gallery-candidates/gallery.xml"]'
+   ```
+
+3. As a site administrator, go to **Settings → Website → Plugins → Plugin Gallery**. Search for the plugin by name, open it, review version **1.0.1.0**, then choose **Install → OK**. A cached list may take time to refresh. If the entry is missing, check the exact OJS version, JSON syntax and server access to `raw.githubusercontent.com`.
+4. Follow steps 3 and 4 under [Install one plugin](#install-one-plugin). Discussion starts paused. Citation scans require separate configuration. Each plugin can be enabled for just the journals that need it.
+5. Restore the previous catalog setting after testing. Removing a catalog leaves installed plugins in place. Disable any you no longer want. Restore the backup to roll back database changes. Avoid duplicate listings if PKP adds these products in the future.
+
+See [OJS 3.5.0-7 configuration](https://github.com/pkp/ojs/blob/3_5_0-7/config.TEMPLATE.inc.php#L304-L306) and the [maintainer review guide](docs/review.md).
+
 ## Compatibility and limits
 
 Tested with OJS **3.5.0-7**, the default theme, PHP **8.3**, MariaDB **10.11** and English interface labels. These are community plugins. Other versions, database drivers, custom themes and subscription workflows need their own staging checks. The examples assume OJS path-based URLs.
