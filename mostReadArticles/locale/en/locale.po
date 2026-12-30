@@ -1,0 +1,34 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.mostReadArticles.name"
+msgstr "Most Read Articles"
+
+msgid "plugins.generic.mostReadArticles.description"
+msgstr "Display a ranked list of published articles with authors, page views and citation counts."
+
+msgid "plugins.generic.mostReadArticles.mostReadArticles"
+msgstr "Most read articles"
+
+msgid "plugins.generic.mostReadArticles.allTime"
+msgstr "All time"
+
+msgid "plugins.generic.mostReadArticles.view"
+msgstr "view"
+
+msgid "plugins.generic.mostReadArticles.views"
+msgstr "views"
+
+msgid "plugins.generic.mostReadArticles.citation"
+msgstr "citation"
+
+msgid "plugins.generic.mostReadArticles.citations"
+msgstr "citations"
+
+msgid "plugins.generic.mostReadArticles.citationsUnavailable"
+msgstr "Citations unavailable"
+
+msgid "plugins.generic.mostReadArticles.editorApproved"
+msgstr "Editor-approved"

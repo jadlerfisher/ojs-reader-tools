@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.readingAppearance.name"
+msgstr "Reading Appearance"
+
+msgid "plugins.generic.readingAppearance.description"
+msgstr "Let readers switch between light, dark and system appearance."
+
+msgid "plugins.generic.readingAppearance.readingPreferences"
+msgstr "Reading preferences"
+
+msgid "plugins.generic.readingAppearance.appearance"
+msgstr "Appearance"
+
+msgid "plugins.generic.readingAppearance.system"
+msgstr "System"
+
+msgid "plugins.generic.readingAppearance.light"
+msgstr "Light"
+
+msgid "plugins.generic.readingAppearance.dark"
+msgstr "Dark"
+
+msgid "plugins.generic.readingAppearance.articleText"
+msgstr "Article text"
+
+msgid "plugins.generic.readingAppearance.default"
+msgstr "Default"
+
+msgid "plugins.generic.readingAppearance.large"
+msgstr "Large"
+
+msgid "plugins.generic.readingAppearance.larger"
+msgstr "Larger"

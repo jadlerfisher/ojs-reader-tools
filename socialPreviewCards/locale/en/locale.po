@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.socialPreviewCards.name"
+msgstr "Social Preview Cards"
+
+msgid "plugins.generic.socialPreviewCards.description"
+msgstr "Generate branded sharing images and link previews for published journal pages."
+
+msgid "plugins.generic.socialPreviewCards.setTheDesignForThisJournal"
+msgstr "Set the design for this journal’s public links. Leave names blank to use the OJS journal name and acronym."
+
+msgid "plugins.generic.socialPreviewCards.brandingSavedNewCardsAreCreated"
+msgstr "Branding saved. New cards are created as pages are visited."
+
+msgid "plugins.generic.socialPreviewCards.journalDisplayName"
+msgstr "Journal display name"
+
+msgid "plugins.generic.socialPreviewCards.shortName"
+msgstr "Short name"
+
+msgid "plugins.generic.socialPreviewCards.useTheJournalHeaderLogoWhen"
+msgstr "Use the journal header logo when available (PNG or JPEG)"
+
+msgid "plugins.generic.socialPreviewCards.footerText"
+msgstr "Footer text"
+
+msgid "plugins.generic.socialPreviewCards.background"
+msgstr "Background"
+
+msgid "plugins.generic.socialPreviewCards.accent"
+msgstr "Accent"
+
+msgid "plugins.generic.socialPreviewCards.titleTypeface"
+msgstr "Title typeface"
+
+msgid "plugins.generic.socialPreviewCards.serif"
+msgstr "Serif"
+
+msgid "plugins.generic.socialPreviewCards.sansSerif"
+msgstr "Sans serif"
+
+msgid "plugins.generic.socialPreviewCards.artwork"
+msgstr "Artwork"
+
+msgid "plugins.generic.socialPreviewCards.waves"
+msgstr "Waves"
+
+msgid "plugins.generic.socialPreviewCards.orbit"
+msgstr "Orbit"
+
+msgid "plugins.generic.socialPreviewCards.saveBranding"
+msgstr "Save branding"
+
+msgid "plugins.generic.socialPreviewCards.journalHomepage"
+msgstr "Journal homepage"
+
+msgid "plugins.generic.socialPreviewCards.downloadPreview"
+msgstr "Download preview"
+
+msgid "plugins.generic.socialPreviewCards.1200630Jpeg"
+msgstr "· 1200 × 630 JPEG"
+
+msgid "plugins.generic.socialPreviewCards.imageUnavailableCheckThePublicJournal"
+msgstr "Image unavailable. Check the public journal directory, PHP GD, JPEG, FreeType and OJS fonts."
+
+msgid "plugins.generic.socialPreviewCards.saveToRefreshThePreviewEach"
+msgstr "Save to refresh the preview. Each published article receives its own title, byline and issue details."
+
+msgid "plugins.generic.socialPreviewCards.currentJournalSharingCard"
+msgstr "Current journal sharing card"

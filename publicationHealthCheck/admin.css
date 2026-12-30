@@ -1,0 +1,10 @@
+.phc{color:#18343a;font:15px/1.55 system-ui,sans-serif;max-width:930px;padding:1.3rem}
+.phc h1{font:normal 2.15rem/1.2 Georgia,serif;margin:0 0 .7rem}
+.phc h2{font-size:1.15rem;margin:0}
+.phc a{color:#00675e;text-decoration:underline;text-underline-offset:3px}
+.phc button,.phc .phc-btn{display:inline-block;background:#125d58;color:white;padding:.58em 1em;border:0;border-radius:5px;font-weight:600;text-decoration:none;cursor:pointer}
+.phc button:disabled{opacity:.7}
+.phc article{border:1px solid #ccd8dd;border-radius:8px;background:white;padding:1.2rem;margin:1rem 0;overflow-wrap:anywhere}
+.phc ul{padding:.65rem 1.9rem;background:#fff3d9;color:#793d16}
+.phc-clear{color:#00675e;font-weight:600}
+.phc-report:not(:empty){margin-top:.8rem;border-left:3px solid #427b78;padding:.4rem .8rem;background:#f0f6f5}

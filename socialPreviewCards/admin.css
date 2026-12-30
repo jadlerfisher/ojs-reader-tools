@@ -1,0 +1,14 @@
+.spc{color:#18343a;font:15px/1.55 system-ui,sans-serif;max-width:1180px;padding:1.3rem}
+.spc h1{font:normal 2.2rem/1.2 Georgia,serif;margin:0 0 .7rem}
+.spc h2{font-size:1.15rem;margin:0 0 .8rem}
+.spc a{color:#00675e;text-decoration:underline;text-underline-offset:3px}
+.spc [role=status]{background:#e1f3ee;padding:12px}
+.spc-columns{display:grid;grid-template-columns: minmax(290px,2fr) minmax(0,3fr);gap:2rem;margin-top:1.4rem}
+.spc img{width:100%;height:auto;border-radius:7px}
+.spc formrticle{border:1px solid #ccd8dd;border-radius:8px;background:white;padding:1.2rem}
+.spc label{display:block;margin-bottom:1rem;font-weight:600}
+.spc select,.spc input[type=text]{width:100%;padding:7px;border:1px solid #96aeb4;background:white;border-radius:4px;display:block;margin-top:.3rem;font:inherit;font-weight:400;color:inherit}
+.spc-colors{display:flex;flex-wrap:wrap;gap:1rem}
+.spc input[type=color]{display:block;min-width:6rem;height:2.1rem}
+.spc button{display:inline-block;background:#125d58;color:white;padding:.65em 1em;border:0;border-radius:5px;font-weight:600;text-decoration:none;cursor:pointer}
+@media(max-width:870px){.spc-columns{grid-template-columns:1fr}}
