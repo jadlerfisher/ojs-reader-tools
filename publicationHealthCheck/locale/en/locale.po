@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.publicationHealthCheck.name"
+msgstr "Publication Health Check"
+
+msgid "plugins.generic.publicationHealthCheck.description"
+msgstr "Review published article metadata, galleys, DOI destinations and Crossref records."
+
+msgid "plugins.generic.publicationHealthCheck.published"
+msgstr "published"
+
+msgid "plugins.generic.publicationHealthCheck.onThisPageNeedReview"
+msgstr "on this page need review"
+
+msgid "plugins.generic.publicationHealthCheck.checksApplyToCurrentArticlesIn"
+msgstr "Checks apply to current articles in published issues. An editorial may have no abstract. Review flags before making changes."
+
+msgid "plugins.generic.publicationHealthCheck.downloadPageCsv"
+msgstr "Download page CSV"
+
+msgid "plugins.generic.publicationHealthCheck.nbspUpTo25RecordsPer"
+msgstr "&nbsp; Up to 25 records per page"
+
+msgid "plugins.generic.publicationHealthCheck.noFlagsInStoredRecords"
+msgstr "No flags in stored records"
+
+msgid "plugins.generic.publicationHealthCheck.crossrefAndDoiRedirect"
+msgstr "Crossref and DOI redirect ·"
+
+msgid "plugins.generic.publicationHealthCheck.inspectPublicPage"
+msgstr "Inspect public page"
+
+msgid "plugins.generic.publicationHealthCheck.noPublishedArticlesFound"
+msgstr "No published articles found."
+
+msgid "plugins.generic.publicationHealthCheck.previousPage"
+msgstr "Previous page"
+
+msgid "plugins.generic.publicationHealthCheck.nextPage"
+msgstr "Next page"
+
+msgid "plugins.generic.publicationHealthCheck.publicChecksRequestTheArticleWithout"
+msgstr "Public checks request the article without your login. They are temporary and excluded from the CSV. Online DOI comparisons require the optional server refresh."
+
+msgid "plugins.generic.publicationHealthCheck.compareTheCrossrefTitle"
+msgstr "Compare the Crossref title"
+
+msgid "plugins.generic.publicationHealthCheck.compareTheCrossrefResourceUrl"
+msgstr "Compare the Crossref resource URL"
+
+msgid "plugins.generic.publicationHealthCheck.reviewTheDoiRedirectDestination"
+msgstr "Review the DOI redirect destination"
+
+msgid "plugins.generic.publicationHealthCheck.missingTitle"
+msgstr "Missing title"
+
+msgid "plugins.generic.publicationHealthCheck.checkMissingAuthors"
+msgstr "Check missing authors"
+
+msgid "plugins.generic.publicationHealthCheck.checkMissingAbstract"
+msgstr "Check missing abstract"
+
+msgid "plugins.generic.publicationHealthCheck.missingPublicationDate"
+msgstr "Missing publication date"
+
+msgid "plugins.generic.publicationHealthCheck.missingOrUnrecognizedDoi"
+msgstr "Missing or unrecognized DOI"
+
+msgid "plugins.generic.publicationHealthCheck.missingOrMismatchedGalleyFileRecord"
+msgstr "Missing or mismatched galley file record"
+
+msgid "plugins.generic.publicationHealthCheck.noUsableGalleyRecord"
+msgstr "No usable galley record"
+
+msgid "plugins.generic.publicationHealthCheck.noFiles"
+msgstr "No files"
+
+msgid "plugins.generic.publicationHealthCheck.untitledArticle"
+msgstr "Untitled article"
+
+msgid "plugins.generic.publicationHealthCheck.notChecked"
+msgstr "Not checked"
+
+msgid "plugins.generic.publicationHealthCheck.otherFile"
+msgstr "Other file"
+
+msgid "plugins.generic.publicationHealthCheck.remote"
+msgstr "Remote"
+
+msgid "plugins.generic.publicationHealthCheck.checking"
+msgstr "Checking…"
+
+msgid "plugins.generic.publicationHealthCheck.duplicateCitationTitle"
+msgstr "Duplicate citation_title"
+
+msgid "plugins.generic.publicationHealthCheck.missingOrDifferentCitationDoi"
+msgstr "Missing or different citation_doi"
+
+msgid "plugins.generic.publicationHealthCheck.indexingRestricted"
+msgstr "Indexing restricted"
+
+msgid "plugins.generic.publicationHealthCheck.noCanonicalLink"
+msgstr "No canonical link"
+
+msgid "plugins.generic.publicationHealthCheck.compareCanonicalUrl"
+msgstr "Compare canonical URL"
+
+msgid "plugins.generic.publicationHealthCheck.noCitationPdfUrl"
+msgstr "No citation_pdf_url"
+
+msgid "plugins.generic.publicationHealthCheck.externalPdfNeedsManualReview"
+msgstr "External PDF needs manual review"
+
+msgid "plugins.generic.publicationHealthCheck.checkPublicPdfResponse"
+msgstr "Check public PDF response"
+
+msgid "plugins.generic.publicationHealthCheck.pdfRedirectedOrHeadUnavailable"
+msgstr "PDF redirected or HEAD unavailable"
+
+msgid "plugins.generic.publicationHealthCheck.noFlagsOnThePublicPage"
+msgstr "No flags on the public page or PDF headers"
+
+msgid "plugins.generic.publicationHealthCheck.couldNotCheckDirectlyOpenThe"
+msgstr "Could not check directly. Open the article signed out and check for a redirect or restricted access."
+
+msgid "plugins.generic.publicationHealthCheck.missing"
+msgstr "Missing"

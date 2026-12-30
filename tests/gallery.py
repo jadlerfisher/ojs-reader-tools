@@ -1,5 +1,7 @@
 """Check Gallery metadata, upload contents and English translation keys."""
+import argparse
 import hashlib
+import urllib.request
 import re
 import tarfile
 import xml.etree.ElementTree as ET
@@ -7,16 +9,39 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 NS = "{http://pkp.sfu.ca}"
-PRODUCTS = {"citationReview", "passageDiscussion", "issueSideMenu"}
+PRODUCTS = {
+    "citationReview", "passageDiscussion", "issueSideMenu", "socialPreviewCards",
+    "publicationHealthCheck", "readingAppearance", "enhancedJournalFeeds", "mostReadArticles",
+}
 
 
-def verify(plugin):
+def verify(plugin, online=False):
     slug = plugin.attrib["product"]
     release = plugin.find(NS + "release")
     version = release.attrib["version"]
     package = ROOT / "downloads" / f"{slug}-{version}.tar.gz"
     data = package.read_bytes()
-    assert release.findtext(NS + "package").endswith("/downloads/" + package.name)
+    assert len(plugin.findall(NS + "release")) == 1
+    assert plugin.attrib["category"] == "generic"
+    assert re.fullmatch(r"[0-9]+(?:\.[0-9]+){3}", version)
+    url = release.findtext(NS + "package")
+    base = "https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/"
+    assert url.startswith(base)
+    commit = url[len(base):].split("/")[0]
+    assert re.fullmatch("[a-f0-9]{40}", commit)
+    assert url == base + commit + "/downloads/" + package.name
+    assert plugin.findtext(NS + "homepage") == (
+        f"https://github.com/jadlerfisher/ojs-reader-tools/tree/{commit}/{slug}"
+    )
+    assert plugin.findtext(NS + "name") == (ROOT / slug / "README.md").read_text(
+        encoding="utf8"
+    ).splitlines()[0].removeprefix("# ")
+    assert plugin.findtext(NS + "maintainer/" + NS + "email")
+    assert [(c.get("application"), v.text) for c in release.findall(NS + "compatibility")
+            for v in c.findall(NS + "version")] == [("ojs2", "3.5.0.7")]
+    if online:
+        with urllib.request.urlopen(url, timeout=30) as response:
+            assert response.read() == data, "Public archive differs: " + slug
     # PKP requires the MD5 field in plugins.xml. Also check the SHA-256 manifest.
     assert hashlib.md5(data).hexdigest() == release.attrib["md5"]
     digest = hashlib.sha256(data).hexdigest()
@@ -55,8 +80,11 @@ def verify(plugin):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--online", action="store_true", help="compare public downloads byte for byte")
+    args = parser.parse_args()
     catalog = ET.parse(ROOT / "gallery.xml").getroot()
     assert {node.attrib["product"] for node in catalog} == PRODUCTS
     assert len(catalog) == len(PRODUCTS)
     for entry in catalog:
-        verify(entry)
+        verify(entry, args.online)

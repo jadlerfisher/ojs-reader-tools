@@ -1,0 +1,6 @@
+#ejf-links{display:flex;gap:.65rem .85rem;flex-wrap:wrap;align-items:center;margin:1.5rem 0;padding:1.1rem;border:1px solid #91a8ad77;border-radius:.5rem;font:500 .95rem/1.5 system-ui,sans-serif}
+#ejf-links strong{display:inline-flex;gap:.6rem;align-items:center;margin-right:auto}
+#ejf-links strong:before{content:"";height:1.15rem;width:1.15rem;background:radial-gradient(circle at left bottom,currentColor 0 14%,transparent 16% 39%,currentColor 41% 49%,transparent 51% 75%,currentColor 76% 85%,transparent 87%);color:#c25b15}
+#ejf-links a{text-decoration:underline;text-underline-offset:3px}
+#ejf-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:700px){#ejf-links strong{width:100%}#ejf-links a{padding:.35rem 0}}

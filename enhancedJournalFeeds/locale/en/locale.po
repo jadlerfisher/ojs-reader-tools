@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.enhancedJournalFeeds.name"
+msgstr "Enhanced Journal Feeds"
+
+msgid "plugins.generic.enhancedJournalFeeds.description"
+msgstr "Sort articles by publication date and make enabled article and announcement feeds easier to find."
+
+msgid "plugins.generic.enhancedJournalFeeds.followThisJournal"
+msgstr "Follow this journal"
+
+msgid "plugins.generic.enhancedJournalFeeds.journalFeeds"
+msgstr "Journal feeds"
+
+msgid "plugins.generic.enhancedJournalFeeds.articles"
+msgstr "Articles"
+
+msgid "plugins.generic.enhancedJournalFeeds.announcements"
+msgstr "Announcements"
+
+msgid "plugins.generic.enhancedJournalFeeds.readTitle"
+msgstr "Read {$title}."

@@ -60,4 +60,104 @@
 			<description locale="en">Initial Gallery candidate with English translation files. Use the PHP command line to enroll a verified editor with an authenticator. Discovery requires cURL, an OpenAlex API key and a scheduled command. Check API quotas and terms. See the plugin guide.</description>
 		</release>
 	</plugin>
+
+	<plugin category="generic" product="readingAppearance">
+		<name locale="en">Reading Appearance</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/readingAppearance</homepage>
+		<summary locale="en">Let readers switch between light and dark pages and enlarge article text.</summary>
+		<description locale="en">Readers can follow their device colors or select a light or dark appearance. Preferences stay in the browser for this journal. Article text size affects abstracts and inline HTML. Separate PDF viewers keep their own controls.</description>
+		<installation locale="en">Enable under Generic Plugins and open a public journal page with JavaScript enabled. Check contrast and form controls on your theme.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.0.0" md5="08dea4ded21b5388a885774d88f0e410">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/downloads/readingAppearance-1.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">First proposed Gallery listing. Enable under Generic Plugins and open a public journal page with JavaScript enabled. Check contrast and form controls on your theme.</description>
+		</release>
+	</plugin>
+
+	<plugin category="generic" product="enhancedJournalFeeds">
+		<name locale="en">Enhanced Journal Feeds</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/enhancedJournalFeeds</homepage>
+		<summary locale="en">Help readers follow new articles and announcements by RSS and Atom.</summary>
+		<description locale="en">This plugin sorts recent publications by publication date and adds links for enabled OJS feeds on the homepage. It uses the existing feed addresses and provides no external subscription service.</description>
+		<installation locale="en">Enable Web Feed for articles or Announcement Feed and announcements for news. In each source plugin choose a display setting that includes the homepage. Enable Enhanced Journal Feeds.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.0.0" md5="dc8a43a3cc0cb5d2b6550b75e4c60602">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/downloads/enhancedJournalFeeds-1.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">First proposed Gallery listing. Enable Web Feed for articles or Announcement Feed and announcements for news. In each source plugin choose a display setting that includes the homepage. Enable Enhanced Journal Feeds.</description>
+		</release>
+	</plugin>
+
+	<plugin category="generic" product="socialPreviewCards">
+		<name locale="en">Social Preview Cards</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/socialPreviewCards</homepage>
+		<summary locale="en">Create branded images for shared links to public journal pages.</summary>
+		<description locale="en">Journal managers choose artwork, colors and type for locally generated sharing images. Published article cards use public titles, authors and issue details. External sites can fetch and cache public images. The plugin does not contact social platforms.</description>
+		<installation locale="en">Requires PHP GD with JPEG and FreeType, mbstring, OJS and mPDF fonts and writable public journal storage. Enable the plugin and open Social Preview Cards in the dashboard. Avoid duplicate Open Graph tags.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.0.0" md5="0ce51744c9265c2e0041bebc0d2bf49c">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/downloads/socialPreviewCards-1.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">First proposed Gallery listing. Requires PHP GD with JPEG and FreeType, mbstring, OJS and mPDF fonts and writable public journal storage. Enable the plugin and open Social Preview Cards in the dashboard. Avoid duplicate Open Graph tags.</description>
+		</release>
+	</plugin>
+
+	<plugin category="generic" product="publicationHealthCheck">
+		<name locale="en">Publication Health Check</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/publicationHealthCheck</homepage>
+		<summary locale="en">Help journal managers review published article records and public pages.</summary>
+		<description locale="en">A private report highlights missing metadata, galley records and DOI issues. Managers can export a page of results or check a public page without sign-in cookies. Optional server checks send public DOIs to Crossref and doi.org. The plugin does not edit publications.</description>
+		<installation locale="en">Enable under Generic Plugins and open Publication Health Check in the dashboard. Optional comparisons need a separate PHP command, cURL and private storage.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.0.0" md5="acd2d73a2f682a4371a62f6e18e6a2c2">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/downloads/publicationHealthCheck-1.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">First proposed Gallery listing. Enable under Generic Plugins and open Publication Health Check in the dashboard. Optional comparisons need a separate PHP command, cURL and private storage.</description>
+		</release>
+	</plugin>
+
+	<plugin category="generic" product="mostReadArticles">
+		<name locale="en">Most Read Articles</name>
+		<homepage>https://github.com/jadlerfisher/ojs-reader-tools/tree/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/mostReadArticles</homepage>
+		<summary locale="en">Show popular articles with authors, all-time views and available citations.</summary>
+		<description locale="en">The homepage ranks up to six published articles by processed OJS article page views. It uses approved citations from an initialized and enabled Citation Review plugin. An optional server job can fetch separate counts by sending public DOIs to Crossref. Unavailable counts are labeled.</description>
+		<installation locale="en">Enable OJS usage statistics and allow time for processing. Enable this plugin under Generic Plugins. Optional Crossref refreshes need PHP CLI, cURL and private storage.</installation>
+		<maintainer>
+			<name>Joshua A. Fisher, Ph.D.</name>
+			<institution>Association for Research in Digital Interactive Narratives</institution>
+			<email>joshua.fisher@bsu.edu</email>
+		</maintainer>
+		<release date="2026-12-30" version="1.0.0.0" md5="b39c5f1a1a362bf262b1612807dbd621">
+			<package>https://raw.githubusercontent.com/jadlerfisher/ojs-reader-tools/57c7d164b8007ff4ae1fe3b14d967000fdafe8ed/downloads/mostReadArticles-1.0.0.0.tar.gz</package>
+			<compatibility application="ojs2">
+				<version>3.5.0.7</version>
+			</compatibility>
+			<description locale="en">First proposed Gallery listing. Enable OJS usage statistics and allow time for processing. Enable this plugin under Generic Plugins. Optional Crossref refreshes need PHP CLI, cURL and private storage.</description>
+		</release>
+	</plugin>
 </plugins>

@@ -1,0 +1,32 @@
+#reading-appearance{display:flex;justify-content:flex-end;gap:.4rem 1rem;flex-wrap:wrap;align-items:center;padding:.7rem 0;border-bottom:1px solid #889da34d;margin-bottom:1rem}
+#reading-appearance label{display:flex;gap:.45rem;align-items:center;font:500 .86rem/1.5 system-ui,sans-serif;margin:0}
+#reading-appearance select{font:inherit;border:1px solid #809397;border-radius:.45rem;background:transparent;color:inherit;padding:.35rem;min-height:2rem;max-width:100%}
+#reading-appearance select:focus-visible{outline:3px solid #498fa5;outline-offset:2px}
+@media screen{
+  html[data-reading-mode=dark]{color-scheme:dark;--ra-bg:#121e26;--ra-card:#1d2e38;--ra-fg:#e4edf0;--ra-sub:#c0d0d8;--ra-link:#86dfca}
+  html[data-reading-mode=dark] :is(body,.pkp_structure_page,.pkp_structure_content,.pkp_structure_main,.pkp_structure_sidebar,.page,.page_index_journal,.obj_article_details,.obj_issue_toc,.cmp_form,.inline_html_galley,.inline_html_galley article,.inline_html_galley main,.obj_article_summary,.page_article .entry_details,.page_article .main_entry){
+    color:var(--ra-fg);background:var(--ra-bg);border-color:#455963
+  }
+  html[data-reading-mode=dark] :is(.pkp_structure_head,.pkp_structure_footer_wrapper,.pkp_block,.pkp_navigation_primary ul,.pkp_navigation_user ul,.pkp_site_nav_menu,.pkp_page_footer,.pkp_brand_footer,.cmp_breadcrumbs,.obj_issue_toc .section h2,.current_issue_title,.page_article .item,.obj_article_details .item .label,pre,blockquote,table,th,td,#ism-side details,#ism-turn a,#pd-discussion,#cr-cited-by,#most-read-articles li,#ejf-links){
+    background:var(--ra-card);color:var(--ra-fg);border-color:#455963
+  }
+  html[data-reading-mode=dark] body :is(h1,h2,h3,h4,h5,h6,.page_title,.pkp_site_name a,.pkp_navigation_primary>li>a,.pkp_navigation_user>li>a,.obj_article_details .item .label,#ism-side summary,#most-read-articles h2){color:var(--ra-fg)}
+  html[data-reading-mode=dark] body :is(.authors,.date,.pages,.subtitle,.description,.cmp_breadcrumbs li,.obj_article_details .item .value,#most-read-articles .mr-authors,#most-read-articles .mr-metrics){color:var(--ra-sub)}
+  html[data-reading-mode=dark] body a:not(.cmp_button):not(.obj_galley_link):not(.pkp_button){color:var(--ra-link)}
+  html[data-reading-mode=dark] body :is(a.obj_galley_link,a.cmp_button,button.pkp_button,button[type=submit]){background:#205b61;color:white;border-color:#56a19e}
+  html[data-reading-mode=dark] :is(select,option,textarea,input:not([type=submit])){color:var(--ra-fg);background:var(--ra-card);border-color:#68808a}
+  html[data-reading-mode=dark] :focus-visible{outline:3px solid #ffc274;outline-offset:2px}
+  html[data-reading-mode=dark] .pkp_brand_footer img{background:#f0f5f5;border-radius:5px;padding:.45rem}
+  html[data-reading-mode=dark] #ism-side,html[data-reading-mode=dark] #ism-turn{--ism-color:#86dfca;--ism-border:#547781}
+  html[data-reading-mode=dark] #ism-contents li a[aria-current]{background:#254849;color:#fff}
+  html[data-reading-mode=dark] #ism-contents li a,html[data-reading-mode=dark] #cr-cited-by a{color:#8ce5d2}
+  html[data-reading-mode=dark] #ism-contents li::marker,html[data-reading-mode=dark] #ism-contents h2{color:#d1dfe0}
+  html[data-reading-mode=dark] #pd-discussion,html[data-reading-mode=dark] .inline_html_galley :is(.jn-marker,.jn-choose,.jn-mark){--teal:#99e4d2;--ink:#e9f0ed;--paper:#1d2e38;--muted:#cfdbdb;--line:#63808a;--raised:#284650}
+  html[data-reading-mode=dark] #pd-discussion button,html[data-reading-mode=dark] .inline_html_galley :is(.jn-marker,.jn-choose){background:#205b61;color:white}
+  html[data-reading-size=large]{--ra-size:1.25rem}
+  html[data-reading-size=larger]{--ra-size:1.45rem}
+  html:is([data-reading-size=large],[data-reading-size=larger]) :is(.obj_article_details .abstract,.inline_html_galley,.article-body) :is(p,li,blockquote),
+  html:is([data-reading-size=large],[data-reading-size=larger]) .obj_article_details .abstract{font-size:var(--ra-size);line-height:1.75;overflow-wrap:anywhere}
+}
+@media(max-width:520px){#reading-appearance{justify-content:space-between}#reading-appearance label{flex-direction:column;align-items:flex-start;gap:.1rem}}
+@media print{#reading-appearance{display:none}}
