@@ -1,0 +1,53 @@
+.jr{max-width:910px;margin:8px auto 50px;color:#133536;font:15px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+.jr h1,.jr h2,.jr p{margin:0;color:inherit}
+.jr h1{font-size:30px;font-weight:690;letter-spacing:-.03em;line-height:1.22;margin:0 0 6px}
+.jr .jr-header,.jr .jr-row,.jr form,.jr nav,.jr nav a{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.jr .jr-header,.jr .jr-row{justify-content:space-between}
+.jr .jr-header p,.jr form span{color:#466161}
+.jr a,.jr summary{color:#005b61;text-decoration:underline;text-underline-offset:3px;font-weight:600;cursor:pointer;font-size:14px}
+.jr nav{margin:18px 0;gap:clamp(12px,3vw,34px);border-bottom:1px solid #bfcecc}
+.jr nav a{padding:12px 1px;border-bottom:3px solid transparent;color:#495d5e;text-decoration:none}
+.jr nav a[aria-current]{border-bottom-color:#006265;color:#005b61}
+.jr nav span{border-radius:16px;background:#e1ebea;color:#29494b;min-width:25px;text-align:center;font-size:13px}
+.jr nav [aria-current] span{background:#005b61;color:white}
+.jr article,.jr .jr-empty{background:#fff;border:1px solid #cedcd9;border-radius:10px;padding:clamp(15px,2vw,24px);margin-top:16px}
+.jr h2{font:600 21px/1.3 Georgia,serif}
+.jr blockquote{color:#3a5657;background:#f3f7f6;border-left:3px solid #d7a132;padding:10px 15px;margin:14px 0;font:16px/1.48 Georgia,serif}
+.jr .jr-meta{font-size:13px;font-weight:600;color:#466161;margin:12px 0 6px}
+.jr .jr-badge{background:#06575a;color:#fff;padding:3px 7px;border-radius:5px;font-size:12px;margin:0 3px}
+.jr .jr-note,.jr details p{white-space:pre-wrap;font-size:16px;line-height:1.55}
+.jr details p{padding:12px 16px;border-left:2px solid #9bbfbd;margin-top:8px}
+.jr .jr-tools{margin-top:18px;padding-top:15px;border-top:1px solid #dee8e6}
+.jr form{margin:0;font-size:13px}
+.jr button{min-height:42px;padding:9px 20px;border-radius:7px;cursor:pointer;border:1px solid #99adad;color:#204245;font:600 14px/1.4 system-ui;background:white}
+.jr button[value=approve]{color:white;background:#005b61;border-color:#005b61}
+.jr button:hover{background:#eaf4f2}
+.jr button[value=approve]:hover{background:#003c41}
+.jr :is(a,button,summary):focus-visible{outline:3px solid #006265;outline-offset:3px}
+.jr .jr-notice{padding:12px 16px;color:#014e47;background:#def5ea;border-left:4px solid #00756a}
+
+.jr nav{gap:4px 22px}
+.jr nav a{gap:6px}
+.jr .jr-flag,.jr .jr-alert{background:#fff1cc;color:#684100;padding:5px 11px;border-radius:5px;font-weight:600;font-size:14px;display:inline-block;margin:2px 6px 10px 0}
+.jr .jr-alert{display:block;border-left:4px solid #d19a30;padding:12px 16px;margin:12px 0;font-weight:400}
+.jr .jr-tools{gap:14px}
+.jr button[value=spam]{color:#8c2e1c;border-color:#c79e92}
+.jr button[value=spam]:hover{background:#fff0ea}
+.jr .jr-account{margin-top:16px;border-top:1px solid #dee8e6;padding-top:8px}
+.jr .jr-confirm summary{display:list-item;width:fit-content;max-width:100%;box-sizing:border-box;padding:11px 2px;color:#84331f;text-decoration:none}
+.jr .jr-confirm summary:hover{text-decoration:underline}
+.jr .jr-confirm:not([open]) summary span+span,.jr .jr-confirm[open] summary span:first-child{display:none}
+.jr .jr-confirm[open]{flex-basis:100%;background:#fff7e5;border:1px solid #e6ca8e;border-radius:9px;padding:2px 18px 17px}
+.jr .jr-confirm[open] summary{color:#005b61}
+.jr .jr-confirm p{padding:0;border:0;margin:0 0 14px;max-width:68ch;font-size:15px;color:#382f21}
+.jr .jr-confirm strong{display:block;margin-bottom:4px;font-size:16px}
+.jr .jr-confirm button{background:#8c321d;color:white;border-color:#8c321d}
+.jr .jr-confirm button:hover{background:#682513}
+.jr .jr-note-info{color:#425859;max-width:75ch;font-size:15px;line-height:1.55}
+.jr .jr-history,.jr .jr-verify{background:#fff;border:1px solid #cedcd9;border-radius:10px;padding:clamp(14px,2vw,24px);margin-top:16px}
+.jr .jr-history ol{margin:18px 0 0;padding:0}
+.jr .jr-history li{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px solid #d1dfdf;padding:14px 0}
+.jr .jr-history li div+div,.jr .jr-history p{font-size:14px;color:#486265}
+.jr .jr-history h2,.jr .jr-verify h2,.jr .jr-verify p{margin-bottom:14px}
+.jr .jr-verify form{margin-bottom:18px;align-items:end}
+.jr .jr-verify input{display:block;border:1px solid #648280;border-radius:6px;min-height:42px;padding:8px;font-size:18px;letter-spacing:.18em}
